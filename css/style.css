@@ -128,15 +128,13 @@ h4 {
 }
 
 /* ส่วนหัวเว็บไซต์และโลโก้ */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(255, 255, 255, 0.94);
-  border-bottom: 1px solid var(--pink);
-  backdrop-filter: blur(16px);
+.site-header .brand-logo {
+    width: 230px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+    display: block;
 }
-
 .nav-wrap {
   min-height: 78px;
   display: flex;
