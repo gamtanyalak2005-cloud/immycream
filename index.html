@@ -1,60 +1,374 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cream s♡︎da | Commission</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cream s♡︎da — Cute Japanese Idol Graphic Design Studio" />
+  <title>Cream s♡︎da — Graphic Design Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <!-- ส่วนพื้นหลังดาว Animation -->
+  <div class="star-field" id="starField" aria-hidden="true"></div>
 
-  <header>
-    <h1>Cream s♡︎da</h1>
-    <p>A little place for your creative ideas ♡</p>
+  <!-- ส่วนหัวเว็บไซต์และโลโก้ -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Cream s♡︎da Home">
+        <!-- ใช้โลโก้จริงจากโปรเจกต์: assets/logo.png หรือเปลี่ยน path ตรงนี้ได้ -->
+        <img
+          src="assets/logo.png"
+          alt="Cream s♡︎da"
+          class="brand-logo"
+          onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
+        />
+        <span class="brand-fallback" hidden>Cream <span>s♡︎da</span></span>
+      </a>
+
+      <!-- ส่วนเมนูนำทาง -->
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home">HOME</a>
+        <a href="#portfolio">PORTFOLIO</a>
+        <a href="#price">PRICE</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-small btn-outline" href="#portfolio">VIEW WORK</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#price">Price</a>
-    <a href="#order">How to order</a>
-  </nav>
+  <main>
+    <!-- ส่วน Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">CREATIVE GRAPHIC DESIGN STUDIO</p>
+          <h1>Cream <span>s♡︎da</span></h1>
+          <p class="hero-lead">
+            cute graphics for your<br class="desktop-only" />
+            special moments.
+          </p>
+          <p class="hero-text">
+            ออกแบบงานกราฟิกโทน Cute / Pastel / Idol-inspired
+            สำหรับงานพิมพ์ Merchandise และ Digital Graphic
+          </p>
 
-  <main id="home">
-    <h2>Welcome to Cream s♡︎da ♡</h2>
-    <p>Creative design made with love.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-booking-open>BOOKING</button>
+            <a class="btn btn-soft" href="#portfolio">PORTFOLIO</a>
+          </div>
 
-    <section id="price">
-      <h2>Price Menu</h2>
+          <div class="hero-notes">
+            <span>PRINT</span>
+            <i></i>
+            <span>MERCH</span>
+            <i></i>
+            <span>DIGITAL</span>
+          </div>
+        </div>
 
-      <div class="item">
-        <h3>Postcard</h3>
-        <p>Single Side : 100.-</p>
-        <p>Double Sided : 150.-</p>
-      </div>
-
-      <div class="item">
-        <h3>Poster</h3>
-        <p>Single Side : 150.-</p>
-        <p>Double Sided : 200.-</p>
-      </div>
-
-      <div class="item">
-        <h3>Slogan</h3>
-        <p>Single Side : 150.-</p>
-        <p>Double Sided : 200.-</p>
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="mini-label">CREAM S♡︎DA</div>
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-spark spark-a"></div>
+            <div class="hero-spark spark-b"></div>
+            <div class="hero-card-title">sweet<br /><strong>design</strong></div>
+            <div class="hero-card-caption">made with soft colors<br />and a little sparkle.</div>
+            <div class="hero-card-stamp">2027<br /><span>creative menu</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="order">
-      <h2>How to order</h2>
-      <p>Choose your design and contact us ♡</p>
+    <!-- ส่วนแนะนำร้านแบบสั้น -->
+    <section class="intro-strip">
+      <div class="container intro-strip-inner">
+        <p>DESIGN WITH A LITTLE DREAMINESS</p>
+        <span>simple / cute / carefully made</span>
+      </div>
+    </section>
+
+    <!-- ส่วน Portfolio -->
+    <section class="section section-tinted" id="portfolio">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SELECTED CATEGORIES</p>
+            <h2>Portfolio</h2>
+          </div>
+          <p class="section-description">
+            พื้นที่สำหรับใส่ผลงานจริงในอนาคต แยกหมวดหมู่ให้เพิ่มงานได้ง่าย
+          </p>
+        </div>
+
+        <!-- PRINT & PAPER GOODS -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number">01</span>
+            <div>
+              <h3>PRINT &amp; PAPER GOODS</h3>
+              <p>งานพิมพ์และกระดาษสำหรับ Fan Event / Idol / Personal Project</p>
+            </div>
+          </div>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Postcard</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Photocard</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Poster</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Slogan</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Sticker A6</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Sticker Die-cut</h4><span>PRICE —</span></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- MERCHANDISE & PACKAGING -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number pink">02</span>
+            <div>
+              <h3>MERCHANDISE &amp; PACKAGING</h3>
+              <p>งาน Merchandise และ Packaging สำหรับโปรเจกต์พิเศษ</p>
+            </div>
+          </div>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Cup Sleeve</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Paper Bag</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Uchiwa</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Other Merchandise</h4><span>PRICE —</span></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- DIGITAL GRAPHIC -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number yellow">03</span>
+            <div>
+              <h3>DIGITAL GRAPHIC</h3>
+              <p>งานกราฟิกสำหรับ Social Media / Event / Screen</p>
+            </div>
+          </div>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Header / Cover</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>LED Screen</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Preview</h4><span>PRICE —</span></div>
+            </article>
+            <article class="work-card">
+              <div class="work-placeholder">IMAGE<br />PLACEHOLDER</div>
+              <div class="work-info"><h4>Other Digital Graphic</h4><span>PRICE —</span></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- CUSTOMIZATION -->
+        <div class="portfolio-category">
+          <div class="category-heading">
+            <span class="category-number mint">04</span>
+            <div>
+              <h3>CUSTOMIZATION</h3>
+              <p>บริการปรับงานให้เข้ากับความต้องการของแต่ละโปรเจกต์</p>
+            </div>
+          </div>
+          <div class="custom-grid">
+            <div class="custom-card"><strong>01</strong><span>เปลี่ยนสี</span><small>COLOR CHANGE</small></div>
+            <div class="custom-card"><strong>02</strong><span>เปลี่ยนรูปภาพ</span><small>IMAGE CHANGE</small></div>
+            <div class="custom-card"><strong>03</strong><span>เปลี่ยนข้อความ</span><small>TEXT CHANGE</small></div>
+            <div class="custom-card"><strong>04</strong><span>ปรับขนาด / เลย์เอาต์</span><small>LAYOUT ADJUSTMENT</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วน Price -->
+    <section class="section" id="price">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CREATIVE MENU</p>
+            <h2>Price</h2>
+          </div>
+          <p class="section-description">
+            ตารางนี้เตรียมโครงไว้สำหรับกรอกราคาและรายละเอียดจากเมนูจริงภายหลัง
+          </p>
+        </div>
+
+        <div class="price-board">
+          <div class="price-board-top">
+            <div>
+              <span class="tiny-label">CREAM S♡︎DA</span>
+              <h3>DESIGN MENU <span>2027</span></h3>
+            </div>
+            <div class="price-note">PLEASE CHECK DETAILS<br />BEFORE BOOKING</div>
+          </div>
+
+          <!-- ตารางราคากลุ่ม PRINT -->
+          <div class="price-group">
+            <div class="price-group-title">
+              <span>PRINT &amp; PAPER GOODS</span>
+              <small>1 SIDE / 2 SIDE</small>
+            </div>
+            <div class="price-row"><span>Postcard</span><b>— / —</b></div>
+            <div class="price-row"><span>Photocard</span><b>— / —</b></div>
+            <div class="price-row"><span>Poster</span><b>— / —</b></div>
+            <div class="price-row"><span>Slogan</span><b>— / —</b></div>
+            <div class="price-row"><span>Sticker A6</span><b>— / —</b></div>
+            <div class="price-row"><span>Sticker Die-cut</span><b>— / —</b></div>
+          </div>
+
+          <!-- ตารางราคากลุ่ม MERCH -->
+          <div class="price-group">
+            <div class="price-group-title">
+              <span>MERCHANDISE &amp; PACKAGING</span>
+              <small>PRICE</small>
+            </div>
+            <div class="price-row"><span>Cup Sleeve</span><b>—</b></div>
+            <div class="price-row"><span>Paper Bag</span><b>—</b></div>
+            <div class="price-row"><span>Uchiwa</span><b>—</b></div>
+            <div class="price-row"><span>Other Merchandise</span><b>สอบถามราคา</b></div>
+          </div>
+
+          <!-- ตารางราคากลุ่ม DIGITAL -->
+          <div class="price-group">
+            <div class="price-group-title">
+              <span>DIGITAL GRAPHIC</span>
+              <small>PRICE</small>
+            </div>
+            <div class="price-row"><span>Header / Cover</span><b>—</b></div>
+            <div class="price-row"><span>LED Screen</span><b>—</b></div>
+            <div class="price-row"><span>Preview</span><b>—</b></div>
+            <div class="price-row"><span>Other Digital Graphic</span><b>สอบถามราคา</b></div>
+          </div>
+
+          <div class="price-board-bottom">
+            <span>Additional customization can be discussed before booking.</span>
+            <button class="btn btn-primary" data-booking-open>BOOKING</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วน About -->
+    <section class="section section-tinted" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>Made to feel<br /><span>soft &amp; special.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Cream s♡︎da คือร้านออกแบบกราฟิกที่เน้นงาน Cute / Pastel / Dreamy
+            และกลิ่นอาย Japanese Idol สำหรับคนที่อยากให้งานของตัวเองมีความน่ารัก
+            แต่ยังคงความสะอาดและเป็นระเบียบ
+          </p>
+          <p>
+            ตั้งแต่งานพิมพ์ Merchandise ไปจนถึง Digital Graphic
+            ทุกชิ้นสามารถปรับรายละเอียดให้เข้ากับคอนเซปต์ของโปรเจกต์ได้
+          </p>
+          <div class="about-tags">
+            <span>PASTEL</span>
+            <span>CUTE</span>
+            <span>DREAMY</span>
+            <span>IDOL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ส่วน Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">LET'S MAKE SOMETHING CUTE</p>
+            <h2>Contact</h2>
+            <p class="contact-lead">ช่องทางติดต่อสามารถแก้ไขข้อมูลได้ในไฟล์ HTML</p>
+          </div>
+
+          <div class="contact-list">
+            <a href="#" class="contact-item"><span>INSTAGRAM</span><strong>@yourusername</strong></a>
+            <a href="#" class="contact-item"><span>TWITTER / X</span><strong>@yourusername</strong></a>
+            <a href="#" class="contact-item"><span>EMAIL</span><strong>your@email.com</strong></a>
+          </div>
+
+          <button class="btn btn-primary" data-booking-open>BOOKING</button>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Cream s♡︎da</p>
+  <!-- ส่วน Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Cream s♡︎da</span>
+      <span>GRAPHIC DESIGN STUDIO</span>
+      <span>© 2027</span>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- ส่วน Popup ข้อตกลง -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <button class="modal-close" id="bookingClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+      <p class="eyebrow">BEFORE BOOKING</p>
+      <h2 id="bookingTitle">Booking Agreement</h2>
+      <p class="modal-intro">กรุณาอ่านข้อตกลงก่อนเข้าสู่แบบฟอร์มจองคิว</p>
+
+      <div class="agreement-box" id="agreementBox">
+        <!-- รายละเอียดข้อตกลงถูกสร้างจากตัวแปรใน main.js เพื่อให้แก้ไขง่าย -->
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="acceptBooking" type="button">ยอมรับข้อตกลง</button>
+        <button class="btn btn-outline" id="cancelBooking" type="button">ยกเลิก</button>
+      </div>
+      <p class="modal-note">Google Forms จะเปิดเมื่อกดยอมรับข้อตกลงเท่านั้น</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
