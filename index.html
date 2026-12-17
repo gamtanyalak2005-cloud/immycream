@@ -349,15 +349,48 @@
     </div>
   </footer>
 
+  <!-- STYLE PREVIEW : รูปภาพซ้าย / คำอธิบายขวา -->
   <div class="modal-backdrop style-modal-backdrop" id="styleModal" aria-hidden="true">
-    <div class="booking-modal style-modal" role="dialog" aria-modal="true" aria-labelledby="styleModalTitle">
-      <button class="modal-close" id="styleModalClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
-      <p class="eyebrow">CREAM S♡︎DA PORTFOLIO</p>
-      <h2 id="styleModalTitle">Work Style</h2>
-      <p class="modal-intro" id="styleModalDescription">ตัวอย่างแนวทางการออกแบบสำหรับงานประเภทนี้</p>
-      <div class="style-preview-placeholder"><span class="style-preview-sparkle">✦</span><strong id="stylePreviewName">YOUR DESIGN</strong><small>สามารถเพิ่มรูปผลงานจริงของประเภทนี้ได้</small></div>
-      <p class="modal-note">ขณะนี้เป็นพื้นที่แสดงแนวทางงาน สามารถใส่รูปตัวอย่างจริงของแต่ละประเภทเพิ่มเติมได้</p>
-    </div>
+    <section class="style-viewer" role="dialog" aria-modal="true" aria-labelledby="styleModalTitle">
+      <button class="modal-close style-modal-close" id="styleModalClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+
+      <header class="style-viewer-header">
+        <div>
+          <p class="eyebrow">CREAM S♡︎DA PORTFOLIO</p>
+          <h2 id="styleModalTitle">POSTCARD</h2>
+        </div>
+        <span class="style-viewer-label">STYLE COLLECTION</span>
+      </header>
+
+      <div class="style-slide">
+        <div class="style-slide-image" id="styleSlideImage">
+          <div class="style-image-fallback" id="styleImageFallback">
+            <span>✦</span>
+            <strong id="styleFallbackTitle">STYLE PREVIEW</strong>
+            <small>ใส่รูปผลงานของคุณได้ใน main.js</small>
+          </div>
+        </div>
+
+        <div class="style-slide-copy">
+          <p class="style-slide-kicker" id="styleSlideKicker">STYLE 01</p>
+          <h3 id="styleSlideName">Pastel Kawaii</h3>
+          <p class="style-slide-tags" id="styleSlideTags">SWEET · CUTE · PASTEL</p>
+          <p class="style-slide-description" id="styleModalDescription">
+            คำอธิบายแนวทางการออกแบบจะแสดงตรงนี้
+          </p>
+        </div>
+      </div>
+
+      <footer class="style-viewer-footer">
+        <button class="style-arrow" id="stylePrev" type="button" aria-label="สไตล์ก่อนหน้า">‹</button>
+        <div class="style-pagination">
+          <strong id="styleCounter">01 / 04</strong>
+          <div class="style-progress" id="styleProgress" aria-label="เลือกสไตล์">
+          </div>
+        </div>
+        <button class="style-arrow" id="styleNext" type="button" aria-label="สไตล์ถัดไป">›</button>
+      </footer>
+    </section>
   </div>
 
   <!-- ส่วน Popup ข้อตกลง -->
