@@ -1465,3 +1465,172 @@ h4 {
     height: 40px;
   }
 }
+
+
+/* =========================================
+   SWEET DECORATIONS — stars & little hearts
+   ========================================= */
+
+/* Small sparkle beside section headings */
+.section-heading h2::after {
+  content: " ✦";
+  display: inline-block;
+  margin-left: 7px;
+  color: #f1b8d1;
+  font-size: .38em;
+  vertical-align: top;
+  transform: rotate(10deg);
+  text-shadow: 7px 8px 0 rgba(171, 222, 255, .75);
+}
+
+/* Tiny heart beside category titles */
+.category-heading h3::after {
+  content: " ♡";
+  display: inline-block;
+  margin-left: 7px;
+  color: #e9a6c7;
+  font-size: .78em;
+  vertical-align: 12%;
+}
+
+/* Subtle floating decorations in section corners */
+.section::before,
+.section::after {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  line-height: 1;
+  user-select: none;
+}
+.section::before {
+  content: "✦";
+  top: 42px;
+  right: max(4%, calc((100vw - var(--container)) / 2));
+  color: rgba(171, 222, 255, .72);
+  font-size: 24px;
+  text-shadow: 18px 30px 0 rgba(233, 166, 199, .45);
+}
+.section::after {
+  content: "♡";
+  bottom: 38px;
+  left: max(4%, calc((100vw - var(--container)) / 2));
+  color: rgba(233, 166, 199, .55);
+  font-size: 27px;
+  transform: rotate(-12deg);
+  text-shadow: 20px -16px 0 rgba(174, 240, 211, .65);
+}
+
+/* Decorative sparkle on portfolio and customization cards */
+.work-card,
+.custom-card {
+  position: relative;
+  overflow: hidden;
+}
+.work-card::after,
+.custom-card::after {
+  content: "✧";
+  position: absolute;
+  top: 10px;
+  right: 13px;
+  z-index: 2;
+  color: rgba(226, 157, 192, .72);
+  font-size: 17px;
+  line-height: 1;
+  pointer-events: none;
+}
+.custom-card:nth-child(2)::after {
+  content: "♡";
+  color: rgba(226, 157, 192, .72);
+}
+.custom-card:nth-child(3)::after {
+  content: "✦";
+  color: rgba(130, 190, 225, .8);
+}
+
+/* The urgent-work line: a clear little pink heart and highlighted fee */
+.custom-notes .urgent-note {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-top: 9px;
+  padding: 9px 12px;
+  border: 1px solid #f5c7dc;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #fff1f7 0%, #fffafd 70%, #f4fbff 100%);
+}
+.urgent-heart {
+  color: #e98ab5;
+  font-size: 17px;
+  line-height: 1;
+  text-shadow: 0 2px 7px rgba(233, 138, 181, .2);
+  animation: heartBeat 2.2s ease-in-out infinite;
+}
+.urgent-price {
+  padding: 3px 9px;
+  border-radius: 999px;
+  color: #cf719e;
+  background: #ffe0ed;
+  white-space: nowrap;
+}
+.urgent-sparkle {
+  color: #8fc9e9;
+  font-size: 13px;
+  margin-left: 1px;
+}
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  8% { transform: scale(1.16); }
+  16% { transform: scale(1); }
+  24% { transform: scale(1.1); }
+  32% { transform: scale(1); }
+}
+
+/* A few extra star/heart accents in the hero and intro strip */
+.hero-copy .eyebrow::before {
+  content: "✧ ";
+  color: #eaa4c6;
+  font-size: 1.35em;
+}
+.intro-strip-inner p::after {
+  content: "  ♡";
+  color: #eaa4c6;
+  font-size: 1.3em;
+}
+.price-board,
+.about-card,
+.contact-card {
+  position: relative;
+}
+.price-board::after,
+.about-card::after,
+.contact-card::after {
+  content: "✦";
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: rgba(171, 222, 255, .8);
+  font-size: 18px;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .urgent-heart {
+    animation: none;
+  }
+}
+@media (max-width: 720px) {
+  .section::before {
+    top: 25px;
+    right: 18px;
+    font-size: 19px;
+  }
+  .section::after {
+    bottom: 24px;
+    left: 15px;
+    font-size: 21px;
+  }
+  .custom-notes .urgent-note {
+    align-items: flex-start;
+  }
+}

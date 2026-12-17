@@ -1,0 +1,18 @@
+วิธีเพิ่มรูปตัวอย่างใน Style Preview
+
+1. สร้างโฟลเดอร์ images/styles ใน GitHub Repository
+2. อัปโหลดรูปผลงานเข้าไป เช่น postcard-pastel.jpg
+3. เปิด main.js แล้วค้นหา STYLE_DATA
+4. ใส่ path รูปในค่า image เช่น
+   STYLE_DATA["Postcard"][0].image = "images/styles/postcard-pastel.jpg";
+5. แก้ description ได้ในบรรทัดเดียวกัน เช่น
+   STYLE_DATA["Postcard"][0].description = "คำอธิบายสไตล์ของร้าน";
+
+แต่ละประเภทมี 4 สไตล์เริ่มต้น:
+- Pastel Kawaii
+- Dreamy Angel
+- Scrapbook Collage
+- Clean Minimal
+
+เพิ่มสไตล์ได้ด้วย STYLE_DATA["Postcard"].push({...})
+เปลี่ยน "Postcard" เป็นชื่อประเภทงานที่ต้องการ
