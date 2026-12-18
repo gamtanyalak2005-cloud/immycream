@@ -2907,3 +2907,148 @@ h4 {
     padding: 17px;
   }
 }
+
+
+/* =========================================
+   WORKING PROCESS — ICON TIMELINE UPDATE
+   ========================================= */
+.process-heading {
+  text-align: center;
+  margin: 58px 0 28px;
+}
+.process-heading .eyebrow {
+  color: #d77da8;
+  font-weight: 800;
+  letter-spacing: .16em;
+  font-size: 11px;
+}
+.process-heading h3 {
+  color: #6f91aa;
+  letter-spacing: .01em;
+}
+.process-heading > p:last-child {
+  color: #8ba4b7;
+}
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 22px;
+}
+.process-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 21px 17px 19px;
+  border: 1.5px solid #f3bfd7;
+  border-radius: 20px;
+  background: linear-gradient(160deg, #fff 0%, #fffafd 100%);
+  box-shadow: 0 7px 20px rgba(193, 145, 169, .09);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.process-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 11px 24px rgba(193, 145, 169, .15);
+}
+.process-card:nth-child(2),
+.process-card:nth-child(3),
+.process-card:nth-child(4),
+.process-card:nth-child(5) {
+  border-color: #f3bfd7;
+}
+.process-icon-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.process-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 2px solid #efa9ca;
+  border-radius: 17px;
+  background: #f6bcd6;
+  box-shadow: 0 4px 0 #f8dfeb;
+}
+.process-icon svg {
+  display: block;
+  width: 25px;
+  height: 25px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.process-step {
+  color: #d889ae;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .1em;
+}
+.process-card h4 {
+  color: #6689a3;
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0 0 9px;
+}
+.process-card p {
+  color: #829aaa;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0;
+}
+/* Arrow linking each step */
+.process-card:not(:last-child)::after {
+  content: "➜";
+  position: absolute;
+  z-index: 2;
+  top: 42px;
+  right: -22px;
+  width: 22px;
+  color: #e79abb;
+  font-size: 19px;
+  font-weight: 800;
+  text-align: center;
+  pointer-events: none;
+}
+@media (max-width: 1050px) {
+  .process-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .process-card:not(:last-child)::after {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .process-card {
+    padding: 18px 19px;
+  }
+  .process-card:not(:last-child)::after {
+    display: block;
+    content: "↓";
+    top: auto;
+    bottom: -24px;
+    right: 50%;
+    transform: translateX(50%);
+    width: 24px;
+    color: #e79abb;
+    font-size: 21px;
+  }
+  .process-icon-wrap {
+    margin-bottom: 12px;
+  }
+  .process-heading {
+    margin-top: 44px;
+  }
+}
