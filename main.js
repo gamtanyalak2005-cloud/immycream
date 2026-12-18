@@ -226,7 +226,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.getElementById("acceptBooking").addEventListener("click", () => {
-    alert("กรุณาเพิ่มลิงก์ Google Forms ของร้านในไฟล์ main.js ก่อนใช้งาน");
+    alert("https://forms.gle/c3LGozuV6YFWErnX6");
   });
 
   document.addEventListener("keydown", event => {
