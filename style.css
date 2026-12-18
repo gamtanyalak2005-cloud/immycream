@@ -2691,3 +2691,47 @@ h4 {
   background: #fff0d8;
   color: #d5a25d;
 }
+
+/* STYLE VIEW — move navigation arrows to the bottom corners */
+.style-viewer-footer {
+  position: relative;
+  justify-content: center;
+  min-height: 62px;
+}
+
+.style-viewer-footer .style-arrow {
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  text-align: center;
+  transform: none;
+}
+
+.style-viewer-footer #stylePrev {
+  left: 0;
+  right: auto;
+}
+
+.style-viewer-footer #styleNext {
+  right: 0;
+  left: auto;
+}
+
+.style-viewer-footer .style-pagination {
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .style-viewer-footer .style-arrow {
+    width: 40px;
+    height: 40px;
+  }
+}
