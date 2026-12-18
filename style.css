@@ -2783,3 +2783,127 @@ h4 {
   .copy-template-btn { margin-top: 6px; }
   .chat-attachment { width: min(100%, 300px); }
 }
+
+
+/* =========================================
+   UPDATE — READABILITY / WORKING PROCESS
+   ========================================= */
+.work-sizes {
+  color: #7897ad;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.work-sizes span {
+  font-size: 10px;
+}
+.custom-card {
+  gap: 13px;
+}
+.custom-card strong {
+  font-size: 13px;
+}
+.custom-card span {
+  font-size: 17px;
+  line-height: 1.55;
+}
+.custom-card small {
+  font-size: 11px;
+  line-height: 1.65;
+  letter-spacing: 0.06em;
+}
+.custom-price {
+  font-size: 13px;
+}
+.work-detail-card h3 {
+  font-size: 18px;
+}
+.work-detail-card p,
+.work-details-note p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+.process-heading {
+  margin: 54px 0 20px;
+}
+.process-heading .eyebrow {
+  margin-bottom: 7px;
+}
+.process-heading h3 {
+  margin: 0 0 6px;
+  font-size: clamp(26px, 4vw, 36px);
+}
+.process-heading > p:last-child {
+  margin: 0;
+  font-size: 15px;
+}
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+.process-card {
+  min-width: 0;
+  padding: 18px 16px;
+  border: 1px solid var(--blue);
+  border-radius: var(--radius-md);
+  background: rgba(255,255,255,.88);
+  box-shadow: var(--shadow-soft);
+}
+.process-card:nth-child(2) { border-color: var(--pink); }
+.process-card:nth-child(3) { border-color: var(--mint); }
+.process-card:nth-child(4) { border-color: #f1e9b5; }
+.process-card:nth-child(5) { border-color: var(--pink); }
+.process-number {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: var(--blue);
+  font-size: 12px;
+  font-weight: 900;
+}
+.process-card:nth-child(2) .process-number { background: var(--pink); }
+.process-card:nth-child(3) .process-number { background: var(--mint); }
+.process-card:nth-child(4) .process-number { background: var(--yellow); }
+.process-card:nth-child(5) .process-number { background: var(--pink); }
+.process-card h4 {
+  margin: 0 0 9px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.process-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+@media (max-width: 1000px) {
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .work-sizes {
+    font-size: 11px;
+  }
+  .work-sizes span {
+    font-size: 9px;
+  }
+  .custom-card span {
+    font-size: 16px;
+  }
+  .custom-card small {
+    font-size: 11px;
+  }
+  .work-detail-card p,
+  .work-details-note p {
+    font-size: 14px;
+  }
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+  .process-card {
+    padding: 17px;
+  }
+}
