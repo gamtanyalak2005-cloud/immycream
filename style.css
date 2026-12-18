@@ -1735,3 +1735,284 @@ h4 {
   .custom-notes { font-size: 15px; }
   .custom-notes .urgent-note { padding: 14px 15px; }
 }
+
+/* =========================================
+   HOW TO BRIEF / WORK DETAILS / URGENT WORK
+   ========================================= */
+
+/* HOW TO BRIEF popup */
+.howto-modal-backdrop {
+  z-index: 1200;
+}
+
+.howto-modal {
+  position: relative;
+  width: min(720px, calc(100% - 32px));
+  max-height: min(88vh, 900px);
+  overflow-y: auto;
+  margin: auto;
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid var(--pink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  transform: translateY(12px) scale(0.98);
+  transition: transform 0.22s ease;
+}
+
+.howto-modal-backdrop.is-open .howto-modal {
+  transform: translateY(0) scale(1);
+}
+
+.howto-header {
+  padding-right: 28px;
+  margin-bottom: 20px;
+}
+
+.howto-header h2 {
+  margin: 4px 0 8px;
+}
+
+.howto-header p {
+  margin: 0;
+}
+
+.howto-chat {
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--pink);
+  border-radius: var(--radius-md);
+}
+
+.chat-label {
+  margin-bottom: 12px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  opacity: 0.55;
+}
+
+.chat-bubble {
+  max-width: 88%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  border-radius: 18px 18px 18px 6px;
+  background: var(--pink);
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.chat-bubble b,
+.chat-bubble span {
+  display: block;
+}
+
+.chat-bubble span {
+  margin-top: 4px;
+}
+
+.brief-template {
+  margin-top: 18px;
+  padding: 17px;
+  border: 1px dashed var(--yellow);
+  border-radius: var(--radius-md);
+  background: var(--yellow);
+}
+
+.brief-template-head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.brief-template > p {
+  margin: 7px 0 10px;
+  font-size: 12px;
+}
+
+.template-text {
+  padding: 13px 15px;
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.howto-tip {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 13px 15px;
+  border-radius: var(--radius-sm);
+  background: var(--pink);
+}
+
+.howto-tip p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.howto-close-btn {
+  margin-top: 18px;
+}
+
+/* Work Details */
+.work-details-section {
+  background: var(--yellow);
+}
+
+.work-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.work-detail-card {
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--blue);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.work-detail-card:nth-child(2) {
+  border-color: var(--pink);
+}
+
+.work-detail-card:nth-child(3) {
+  border-color: var(--mint);
+}
+
+.work-detail-card:nth-child(4) {
+  border-color: var(--yellow);
+}
+
+.work-detail-card:nth-child(5) {
+  border-color: var(--blue);
+}
+
+.work-detail-card:nth-child(6) {
+  border-color: var(--pink);
+}
+
+.work-detail-number {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  opacity: 0.5;
+}
+
+.work-detail-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.work-detail-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.work-details-note {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 18px;
+  padding: 15px 18px;
+  border: 1px solid var(--pink);
+  border-radius: var(--radius-md);
+  background: var(--white);
+}
+
+.work-details-note p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Urgent Work */
+.urgent-levels {
+  display: grid;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.urgent-level {
+  display: grid;
+  gap: 3px;
+  padding: 11px 13px;
+  border: 1px solid var(--blue);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.urgent-level:nth-child(2) {
+  border-color: var(--pink);
+}
+
+.urgent-level:nth-child(3) {
+  border-color: var(--mint);
+}
+
+.urgent-level span {
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.urgent-bulk {
+  margin-top: 13px;
+}
+
+/* Responsive additions */
+@media (max-width: 700px) {
+  .work-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .howto-modal {
+    width: min(100%, calc(100% - 30px));
+    padding: 22px;
+  }
+
+  .howto-chat {
+    padding: 16px;
+  }
+
+  .chat-bubble {
+    max-width: 100%;
+  }
+
+  .work-detail-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 460px) {
+  .howto-modal {
+    padding: 20px 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .howto-header {
+    padding-right: 20px;
+  }
+
+  .howto-header h2 {
+    font-size: 34px;
+  }
+
+  .howto-chat {
+    padding: 13px;
+  }
+
+  .template-text {
+    font-size: 11px;
+  }
+
+  .urgent-level span,
+  .work-detail-card p {
+    font-size: 12px;
+  }
+}
