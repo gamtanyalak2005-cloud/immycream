@@ -226,7 +226,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.getElementById("acceptBooking").addEventListener("click", () => {
-    alert("https://forms.gle/c3LGozuV6YFWErnX6");
+    window.open("https://forms.gle/c3LGozuV6YFWErnX6");
   });
 
   document.addEventListener("keydown", event => {
