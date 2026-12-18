@@ -2584,3 +2584,118 @@ h4 {
     margin-bottom: 10px;
   }
 }
+
+
+/* STYLE COLLECTION — center navigation arrows vertically beside the preview */
+.style-viewer {
+  position: relative;
+}
+
+.style-viewer-footer {
+  position: static;
+  justify-content: center;
+}
+
+.style-pagination {
+  margin: 0 auto;
+}
+
+.style-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  margin: 0;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  line-height: 1;
+  font-family: Arial, sans-serif;
+  font-size: 31px;
+}
+
+.style-arrow:hover:not(:disabled) {
+  transform: translateY(-50%);
+}
+
+#stylePrev {
+  left: 14px;
+}
+
+#styleNext {
+  right: 14px;
+}
+
+@media (max-width: 640px) {
+  .style-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 27px;
+  }
+
+  #stylePrev {
+    left: 8px;
+  }
+
+  #styleNext {
+    right: 8px;
+  }
+}
+
+/* HOW TO BRIEF — attachment cards */
+.chat-attachment {
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.chat-attachment > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.chat-attachment b {
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.chat-attachment small {
+  display: block;
+  color: #9aabb7;
+  font-size: 7px;
+  line-height: 1.4;
+}
+
+.attachment-icon {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 24px;
+  border-radius: 7px;
+  background: #fff0f6;
+  color: #d987ad;
+  font-weight: 900;
+}
+
+.chat-link {
+  background: #f7fcff;
+}
+
+.chat-link .attachment-icon {
+  background: #eaf7ff;
+  color: #79afd0;
+}
+
+.chat-file {
+  background: #fffaf0;
+}
+
+.chat-file .attachment-icon {
+  background: #fff0d8;
+  color: #d5a25d;
+}
