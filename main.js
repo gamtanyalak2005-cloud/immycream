@@ -20,61 +20,381 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // -----------------------------------------
+    // -----------------------------------------
   // STYLE DATA — เพิ่ม/ลดสไตล์และคำอธิบายได้ตรงนี้
   // image ใส่ path รูป เช่น "images/styles/postcard-pastel.jpg"
   // -----------------------------------------
-  const styleNames = [
-    {
-      name: "Pastel Kawaii",
-      tags: "SWEET · CUTE · PASTEL",
-      description: "โทนสีพาสเทลหวาน ๆ เน้นความน่ารัก ใช้ดาว หัวใจ ริบบิ้น และของตกแต่งเล็ก ๆ ให้ภาพดูสดใส เหมาะกับงานที่ต้องการ Mood & Tone อ่อนโยน"
-    },
-    {
-      name: "Dreamy Angel",
-      tags: "DREAMY · SOFT · ANGEL",
-      description: "สไตล์ฟุ้งฝัน ใช้สีชมพู ฟ้า และขาว เพิ่มปีก เมฆ แสงระยิบระยับ และองค์ประกอบแบบ Angelcore ให้ผลงานดูละมุน"
-    },
-    {
-      name: "Scrapbook Collage",
-      tags: "COLLAGE · LAYER · CREATIVE",
-      description: "จัดวางภาพซ้อนเลเยอร์ ผสมกระดาษ เทป สติกเกอร์ และตัวอักษร ให้ความรู้สึกเหมือนสมุดสะสม มีรายละเอียดให้มองได้หลายจุด"
-    },
-    {
-      name: "Clean Minimal",
-      tags: "SIMPLE · CLEAN · BALANCED",
-      description: "เน้นการจัดวางที่เรียบง่าย ใช้พื้นที่ว่างอย่างเหมาะสม เลือกสีและตัวอักษรเท่าที่จำเป็น เพื่อให้งานดูสะอาดและอ่านง่าย"
-    }
-  ];
 
-  const categories = [
-    "Postcard", "Photocard", "Poster", "Slogan", "Sticker A6",
-    "Sticker Die-cut", "Cup Sleeve", "Paper Bag", "Uchiwa",
-    "Other Merchandise", "Header / Cover", "LED Screen", "Preview",
-    "Other Digital Graphic"
-  ];
+  const STYLE_DATA = {
 
-  // ค่าเริ่มต้นของแต่ละประเภทงาน สามารถแก้ชื่อ/คำอธิบาย/รูปภาพแยกกันได้
-  const STYLE_DATA = {};
-  categories.forEach(category => {
-    STYLE_DATA[category] = styleNames.map((style, index) => ({
-      name: style.name,
-      tags: style.tags,
-      description: `${style.description}\n\nแนวทางนี้สามารถนำไปปรับใช้กับงาน ${category} ได้ โดยปรับองค์ประกอบให้เหมาะกับขนาดและรูปแบบการใช้งาน`,
-      image: ""
-    }));
-  });
+    // =========================================
+    // POSTCARD
+    // =========================================
+    "Postcard": [
+      {
+        name: "Pastel Kawaii",
+        tags: "SWEET · CUTE · PASTEL",
+        description: "โทนสีพาสเทลหวาน ๆ เน้นความน่ารัก ใช้ดาว หัวใจ ริบบิ้น และของตกแต่งเล็ก ๆ ให้ภาพดูสดใส",
+        image: ""
+      },
+      {
+        name: "Dreamy Angel",
+        tags: "DREAMY · SOFT · ANGEL",
+        description: "สไตล์ฟุ้งฝัน ใช้สีชมพู ฟ้า และขาว เพิ่มปีก เมฆ แสงระยิบระยับ และองค์ประกอบแบบ Angelcore",
+        image: ""
+      },
+      {
+        name: "Scrapbook Collage",
+        tags: "COLLAGE · LAYER · CREATIVE",
+        description: "จัดวางภาพซ้อนเลเยอร์ ผสมกระดาษ เทป สติกเกอร์ และตัวอักษร ให้ความรู้สึกเหมือนสมุดสะสม",
+        image: ""
+      },
+      {
+        name: "Clean Minimal",
+        tags: "SIMPLE · CLEAN · BALANCED",
+        description: "เน้นการจัดวางที่เรียบง่าย ใช้พื้นที่ว่างอย่างเหมาะสม เลือกสีและตัวอักษรเท่าที่จำเป็น",
+        image: ""
+      }
+    ],
 
-  // ตัวอย่างการเพิ่มรูปและแก้คำอธิบายให้เฉพาะประเภท:
-  // STYLE_DATA["Postcard"][0].image = "images/styles/postcard-pastel.jpg";
-  // STYLE_DATA["Postcard"][0].description = "คำอธิบายเฉพาะของ Postcard สไตล์นี้";
-  // เพิ่มสไตล์ใหม่โดย push:
-  // STYLE_DATA["Postcard"].push({
-  //   name: "Y2K Pop",
-  //   tags: "COLORFUL · POP · FUN",
-  //   description: "คำอธิบายสไตล์ Y2K Pop",
-  //   image: "images/styles/postcard-y2k.jpg"
-  // });
+
+    // =========================================
+    // PHOTOCARD
+    // =========================================
+    "Photocard": [
+      {
+        name: "Idol Cute",
+        tags: "IDOL · CUTE · SPARKLE",
+        description: "สไตล์น่ารักสำหรับแฟนเมด เน้นกรอบ ตัวอักษร และของตกแต่งเล็ก ๆ ที่ช่วยเสริมภาพศิลปิน",
+        image: ""
+      },
+      {
+        name: "Elegant",
+        tags: "ELEGANT · CLEAN · LUXURY",
+        description: "เน้นความเรียบหรู ใช้พื้นที่ว่าง ตัวอักษรสวย และองค์ประกอบที่ไม่แย่งความเด่นจากภาพหลัก",
+        image: ""
+      },
+      {
+        name: "Y2K Pop",
+        tags: "Y2K · COLORFUL · FUN",
+        description: "ใช้สีสด ตัวอักษรสนุก และกราฟิกแบบยุค 2000 ให้ความรู้สึกซนและโดดเด่น",
+        image: ""
+      },
+      {
+        name: "Soft Romantic",
+        tags: "SOFT · ROMANTIC · SWEET",
+        description: "โทนชมพูอ่อนและสีละมุน เพิ่มหัวใจ ดอกไม้ และรายละเอียดเล็ก ๆ ให้ฟีลโรแมนติก",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // POSTER
+    // =========================================
+    "Poster": [
+      {
+        name: "Editorial",
+        tags: "EDITORIAL · BOLD · MODERN",
+        description: "จัดองค์ประกอบแบบ Editorial เน้น Typography และภาพหลัก ให้ผลงานดูโดดเด่นและมีคาแรกเตอร์",
+        image: ""
+      },
+      {
+        name: "Minimal",
+        tags: "MINIMAL · CLEAN · MODERN",
+        description: "เรียบง่าย ใช้พื้นที่ว่างและองค์ประกอบเท่าที่จำเป็น เพื่อให้ข้อมูลอ่านง่ายและดูเป็นระเบียบ",
+        image: ""
+      },
+      {
+        name: "Dark Fantasy",
+        tags: "DARK · DRAMATIC · FANTASY",
+        description: "โทนเข้ม เพิ่มแสงเงาและองค์ประกอบแฟนตาซี ให้ความรู้สึกลึกลับและมีมิติ",
+        image: ""
+      },
+      {
+        name: "Pop Graphic",
+        tags: "POP · BOLD · COLORFUL",
+        description: "ใช้สีและกราฟิกที่โดดเด่น ตัวอักษรขนาดใหญ่ และองค์ประกอบที่ดึงสายตา",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // SLOGAN
+    // =========================================
+    "Slogan": [
+      {
+        name: "Cute Pop",
+        tags: "CUTE · POP · COLORFUL",
+        description: "ตัวอักษรเด่น อ่านง่ายจากระยะไกล ใช้สีสดและของตกแต่งน่ารัก",
+        image: ""
+      },
+      {
+        name: "Dreamy",
+        tags: "DREAMY · SOFT · PASTEL",
+        description: "ใช้สีพาสเทลและองค์ประกอบฟุ้ง ๆ ให้ข้อความดูนุ่มนวลและโดดเด่น",
+        image: ""
+      },
+      {
+        name: "Bold Typography",
+        tags: "BOLD · TYPE · STRONG",
+        description: "เน้น Typography เป็นหลัก ใช้ตัวอักษรขนาดใหญ่และการจัดวางที่ชัดเจน",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // STICKER A6
+    // =========================================
+    "Sticker A6": [
+      {
+        name: "Kawaii",
+        tags: "KAWAII · SWEET · CUTE",
+        description: "สไตล์น่ารัก สีพาสเทลและของตกแต่งเล็ก ๆ เหมาะกับสติกเกอร์สำหรับสะสม",
+        image: ""
+      },
+      {
+        name: "Yumekawaii",
+        tags: "YUME · PASTEL · DREAMY",
+        description: "โทนชมพู ฟ้า ม่วง และขาว เพิ่มดาว หัวใจ และองค์ประกอบแฟนตาซี",
+        image: ""
+      },
+      {
+        name: "Character Pop",
+        tags: "CHARACTER · POP · FUN",
+        description: "เน้นตัวละครหรือภาพหลักให้เด่น พร้อมกราฟิกและตัวอักษรที่ช่วยเพิ่มความสนุก",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // STICKER DIE-CUT
+    // =========================================
+    "Sticker Die-cut": [
+      {
+        name: "Cute Character",
+        tags: "CUTE · CHARACTER · FUN",
+        description: "เน้นตัวละครและองค์ประกอบน่ารัก เหมาะกับสติกเกอร์ไดคัทสำหรับสะสม",
+        image: ""
+      },
+      {
+        name: "Pastel Deco",
+        tags: "PASTEL · DECOR · SWEET",
+        description: "ใช้โทนพาสเทลและของตกแต่งเล็ก ๆ ให้สติกเกอร์ดูหวานและเข้าถึงง่าย",
+        image: ""
+      },
+      {
+        name: "Bold Pop",
+        tags: "BOLD · POP · GRAPHIC",
+        description: "ใช้เส้นและสีที่ชัดเจน ทำให้ตัวสติกเกอร์มองเห็นง่ายและมีความโดดเด่น",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // CUP SLEEVE
+    // =========================================
+    "Cup Sleeve": [
+      {
+        name: "Cafe Kawaii",
+        tags: "CAFE · KAWAII · SWEET",
+        description: "ออกแบบให้มีบรรยากาศคาเฟ่น่ารัก ใช้สีอ่อนและองค์ประกอบที่ดูอบอุ่น",
+        image: ""
+      },
+      {
+        name: "Idol Event",
+        tags: "IDOL · EVENT · CUTE",
+        description: "เหมาะกับงานวันเกิดและอีเวนต์แฟนเมด เน้นภาพศิลปินและรายละเอียดของงาน",
+        image: ""
+      },
+      {
+        name: "Dreamy Cafe",
+        tags: "DREAMY · SOFT · PASTEL",
+        description: "โทนละมุน เพิ่มดวงดาว เมฆ และองค์ประกอบฟุ้งฝันให้บรรยากาศดูนุ่มนวล",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // PAPER BAG
+    // =========================================
+    "Paper Bag": [
+      {
+        name: "Cute Brand",
+        tags: "CUTE · BRAND · PASTEL",
+        description: "เน้นภาพลักษณ์ของแบรนด์ ใช้สีและองค์ประกอบที่จดจำง่าย พร้อมความน่ารัก",
+        image: ""
+      },
+      {
+        name: "Minimal Brand",
+        tags: "MINIMAL · CLEAN · BRAND",
+        description: "เรียบง่าย ใช้พื้นที่ว่างและองค์ประกอบน้อย เพื่อให้ดูสะอาดและเป็นแบรนด์",
+        image: ""
+      },
+      {
+        name: "Decorative",
+        tags: "DECOR · PATTERN · CUTE",
+        description: "เพิ่มลวดลายและของตกแต่งให้ถุงมีรายละเอียดและดูสนุกมากขึ้น",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // UCHIWA
+    // =========================================
+    "Uchiwa": [
+      {
+        name: "Kawaii Idol",
+        tags: "KAWAII · IDOL · PINK",
+        description: "ตัวอักษรใหญ่ อ่านง่ายจากระยะไกล พร้อมของตกแต่งน่ารัก เหมาะกับงานเชียร์ศิลปิน",
+        image: ""
+      },
+      {
+        name: "Sparkle Pop",
+        tags: "SPARKLE · POP · COLORFUL",
+        description: "ใช้ประกาย ดาว และสีสดเพื่อให้โดดเด่นเวลาถือในคอนเสิร์ต",
+        image: ""
+      },
+      {
+        name: "Romantic",
+        tags: "ROMANTIC · SOFT · SWEET",
+        description: "โทนหวานและโรแมนติก เน้นหัวใจ ดอกไม้ และองค์ประกอบที่ดูละมุน",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // OTHER MERCHANDISE
+    // =========================================
+    "Other Merchandise": [
+      {
+        name: "Cute Merchandise",
+        tags: "CUTE · SWEET · FUN",
+        description: "ออกแบบให้เหมาะกับสินค้าหลากหลายประเภท เน้นความน่ารักและจดจำง่าย",
+        image: ""
+      },
+      {
+        name: "Brand Minimal",
+        tags: "MINIMAL · CLEAN · BRAND",
+        description: "เรียบง่ายและเป็นระเบียบ เหมาะกับสินค้าที่ต้องการภาพลักษณ์สะอาด",
+        image: ""
+      },
+      {
+        name: "Decorative Pop",
+        tags: "POP · COLORFUL · CREATIVE",
+        description: "เน้นสีและกราฟิกที่โดดเด่น เพิ่มรายละเอียดให้สินค้าเป็นจุดสนใจ",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // HEADER / COVER
+    // =========================================
+    "Header / Cover": [
+      {
+        name: "Pastel Cute",
+        tags: "PASTEL · CUTE · SWEET",
+        description: "โทนพาสเทลหวาน ๆ เหมาะกับ Header และ Cover ที่ต้องการบรรยากาศน่ารัก",
+        image: ""
+      },
+      {
+        name: "Dreamy",
+        tags: "DREAMY · SOFT · FANTASY",
+        description: "ใช้แสง เมฆ ดาว และองค์ประกอบฟุ้งฝันเพื่อสร้างบรรยากาศ",
+        image: ""
+      },
+      {
+        name: "Clean Graphic",
+        tags: "CLEAN · MODERN · GRAPHIC",
+        description: "จัดวางแบบเรียบง่าย เน้นข้อความหรือภาพหลักให้ชัดเจน",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // LED SCREEN
+    // =========================================
+    "LED Screen": [
+      {
+        name: "Concert Pop",
+        tags: "CONCERT · POP · BOLD",
+        description: "เน้นข้อความและภาพที่มองเห็นชัดบนจอขนาดใหญ่ พร้อมองค์ประกอบที่ดึงสายตา",
+        image: ""
+      },
+      {
+        name: "Sparkle Idol",
+        tags: "IDOL · SPARKLE · BRIGHT",
+        description: "เพิ่มแสงประกายและองค์ประกอบที่ช่วยสร้างบรรยากาศสำหรับงานแฟนเมด",
+        image: ""
+      },
+      {
+        name: "Minimal Motion",
+        tags: "MINIMAL · CLEAN · MODERN",
+        description: "ใช้กราฟิกเรียบง่ายและองค์ประกอบที่ชัดเจน เหมาะกับการแสดงผลบนจอ",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // PREVIEW
+    // =========================================
+    "Preview": [
+      {
+        name: "Clean Preview",
+        tags: "CLEAN · SIMPLE · CLEAR",
+        description: "จัดวางผลงานให้ดูง่าย เน้นรายละเอียดของชิ้นงานและข้อมูลสำคัญ",
+        image: ""
+      },
+      {
+        name: "Cute Preview",
+        tags: "CUTE · PASTEL · SWEET",
+        description: "เพิ่มองค์ประกอบน่ารักและสีพาสเทลเพื่อให้ Preview ดูมีคาแรกเตอร์",
+        image: ""
+      },
+      {
+        name: "Editorial Preview",
+        tags: "EDITORIAL · MODERN · BOLD",
+        description: "จัดวางแบบ Editorial ให้ตัวอย่างงานดูโดดเด่นและเป็นมืออาชีพ",
+        image: ""
+      }
+    ],
+
+
+    // =========================================
+    // OTHER DIGITAL GRAPHIC
+    // =========================================
+    "Other Digital Graphic": [
+      {
+        name: "Kawaii Digital",
+        tags: "KAWAII · CUTE · PASTEL",
+        description: "งานกราฟิกดิจิทัลโทนน่ารัก ใช้สีพาสเทลและของตกแต่งเล็ก ๆ",
+        image: ""
+      },
+      {
+        name: "Dreamy Digital",
+        tags: "DREAMY · SOFT · FANTASY",
+        description: "เน้นบรรยากาศฟุ้งฝัน ใช้แสง เมฆ ดาว และสีละมุน",
+        image: ""
+      },
+      {
+        name: "Modern Graphic",
+        tags: "MODERN · CLEAN · GRAPHIC",
+        description: "ใช้การจัดวางที่ทันสมัย เน้น Typography และองค์ประกอบที่ชัดเจน",
+        image: ""
+      }
+    ]
+
+  };
 
   // Style preview slider
   const styleModal = document.getElementById("styleModal");
