@@ -3083,3 +3083,40 @@ h4 {
 @media(max-width:960px){.customer-work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.site-header .nav-wrap{min-height:76px;justify-content:space-between}.site-header .brand{top:12px}.site-header .main-nav{margin-top:0}.site-header .header-actions{top:50%}.process-link-card{align-items:flex-start;flex-direction:column;padding:24px 20px}.process-link-card .btn{width:100%}.customer-work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.customer-work-info{padding:12px}.customer-work-info h3{font-size:14px}.customer-work-info p:last-child{font-size:10px}.urgent-image-slot{flex-basis:112px;width:112px;min-height:112px}}
 @media(max-width:460px){.customer-work-grid{grid-template-columns:1fr}.brand-fallback{font-size:19px}}
+
+.style-image-fallback.coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  padding: 40px 25px;
+  box-sizing: border-box;
+}
+
+.coming-soon .coming-star {
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.coming-soon strong {
+  font-size: 28px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.coming-soon small {
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.coming-soon p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.8;
+  letter-spacing: 1.5px;
+}
