@@ -39,25 +39,25 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Japanese magazine",
         tags: "Giveaway · Fanmade Magazine",
         description: "น้องทำได้หลายสไตล์ ไม่มีซ้ำแน่นอน! จะหวาน ๆ น่ารัก สดใส หรือเท่ ๆ ก็ปรับให้เข้ากับคาแรกเตอร์ของแต่ละคนได้หมดเลยดีไซน์สามารถใส่รูปได้หลายรูป พร้อมตกแต่งด้วยข้อความและของจุกจิกน่ารัก ๆ ✿ หรืออยากใส่ ชื่อ / ฉายา / ปีเกิด / คำพูด / ประโยคน่ารัก ๆ หรือข้อความที่มีความหมายกับศิลปินของทุกคนก็ใส่ได้เลยย เหมาะมากสำหรับคนที่อยากได้งานฟีลญี่ปุ่นญี่ใจ",
-        image: "postcard_sy3.jpg"
+        image: "images/postcard_sy3.jpg"
       },
       {
         name: "Birthday Project",
         tags: "Idol · Project",
         description: "ดีไซน์เน้นใบหน้าศิลปิน และ ชื่อโปรเจค อยากได้หวาน ๆ ชมพูฟุ้ง ๆ หรือเปลี่ยนเป็นโทนอื่นให้เข้ากับศิลปินก็จัดให้ได้หมดเลยคั้บบ เหมาะมากสำหรับ Birthday Project, Fan Project หรือของแจกในโปรเจกต์ มากกก ✿",
-        image: "postcard_sy2.jpg"
+        image: "images/postcard_sy2.jpg"
       },
       {
         name: "Flower Garden",
         tags: "Green · sweet · Rose",
         description: "งานโทนหวาน ๆ ฟุ้ง ๆ ที่ได้รับแรงบันดาลใจมาจากสวนดอกไม้ จะเน้น ดอกไม้ ลายลูกไม้ ซุ้มประตู กรอบวินเทจ มาตกแต่งรอบรูป ให้ฟีลเหมือนอยู่ในสวนดอกไม้เล็ก ๆ ของตัวเอง ใครชอบหวาน ๆ เคะ ๆ อันนี้แหละ ♡",
-        image: "postcard_sy4.jpg"
+        image: "images/postcard_sy4.jpg"
       },
       {
         name: "Gothic",
         tags: "Dark · Lolita · Princess",
         description: "งานโทนหวาน ๆ แต่แอบดาร์กนิด ๆ ได้ฟีลคุณหนูเจ้าหญิงที่มีความลึกลับหน่อย ๆ ตกแต่งด้วย ลูกไม้ ไข่มุก โบว์ มงกุฎ กุหลาบ และกรอบลายวินเทจ พร้อมฟอนต์สวย ๆ ที่ช่วยให้งานดูหรูขึ้น",
-        image: "postcard_sy1.jpg"
+        image: "images/postcard_sy1.jpg"
       }
     ],
 
