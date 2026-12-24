@@ -215,13 +215,13 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "เหมาะกับงานวันเกิดและอีเวนต์แฟนเมด เน้นภาพศิลปินและรายละเอียดของงาน",
         image: ""
       },
-     // {
-        //name: "Dreamy Cafe",
-       // tags: "DREAMY · SOFT · PASTEL",
-       // description: "โทนละมุน เพิ่มดวงดาว เมฆ และองค์ประกอบฟุ้งฝันให้บรรยากาศดูนุ่มนวล",
-        //image: ""
-      //}
-    //],
+     {
+      name: "Dreamy Cafe",
+       tags: "DREAMY · SOFT · PASTEL",
+       description: "โทนละมุน เพิ่มดวงดาว เมฆ และองค์ประกอบฟุ้งฝันให้บรรยากาศดูนุ่มนวล",
+      image: ""
+      }
+    ],
 
 
     // -----------------------------------------
