@@ -417,33 +417,95 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function renderStyle() {
-    const styles = currentStyles();
-    if (!styles.length) return;
+  const styles = currentStyles();
+  if (!styles.length) return;
 
-    const item = styles[currentIndex];
-    const total = styles.length;
-    const number = String(currentIndex + 1).padStart(2, "0");
-    const totalText = String(total).padStart(2, "0");
+  const item = styles[currentIndex];
+  const total = styles.length;
+  const number = String(currentIndex + 1).padStart(2, "0");
+  const totalText = String(total).padStart(2, "0");
 
-    styleTitle.textContent = currentCategory.toUpperCase();
-    slideKicker.textContent = `STYLE ${number}`;
-    slideName.textContent = item.name;
-    slideTags.textContent = item.tags || "";
-    slideDescription.textContent = item.description || "";
-    counter.textContent = `${number} / ${totalText}`;
+  // =========================================
+  // COMING SOON MODE
+  // ถ้ายังไม่มีรูป → เต็มหน้าต่าง
+  // =========================================
+  if (!item.image) {
+    styleModal.classList.add("coming-soon-mode");
 
-    slideImage.innerHTML = "";
-    if (item.image) {
-      const image = document.createElement("img");
-      image.src = item.image;
-      image.alt = `${currentCategory} - ${item.name}`;
-      image.onerror = () => {
-        slideImage.innerHTML = fallbackMarkup(item.name);
-      };
-      slideImage.appendChild(image);
-    } else {
-      slideImage.innerHTML = fallbackMarkup(item.name);
-    }
+    slideImage.innerHTML = `
+      <div class="coming-soon-full">
+        <span>✦</span>
+        <strong>COMING SOON</strong>
+        <small>${item.name}</small>
+        <p>THIS STYLE IS CURRENTLY<br>UNDER DEVELOPMENT</p>
+      </div>
+    `;
+
+    return;
+  }
+
+  // =========================================
+  // NORMAL MODE
+  // ถ้ามีรูป → กลับมาเป็นหน้าปกติ
+  // =========================================
+  styleModal.classList.remove("coming-soon-mode");
+
+  styleTitle.textContent = currentCategory.toUpperCase();
+  slideKicker.textContent = `STYLE ${number}`;
+  slideName.textContent = item.name;
+  slideTags.textContent = item.tags || "";
+  slideDescription.textContent = item.description || "";
+  counter.textContent = `${number} / ${totalText}`;
+
+  slideImage.innerHTML = "";
+
+  const image = document.createElement("img");
+  image.src = item.image;
+  image.alt = `${currentCategory} - ${item.name}`;
+
+  image.onerror = () => {
+    styleModal.classList.add("coming-soon-mode");
+
+    slideImage.innerHTML = `
+      <div class="coming-soon-full">
+        <span>✦</span>
+        <strong>COMING SOON</strong>
+        <small>${item.name}</small>
+        <p>THIS STYLE IS CURRENTLY<br>UNDER DEVELOPMENT</p>
+      </div>
+    `;
+  };
+
+  slideImage.appendChild(image);
+
+  progress.innerHTML = "";
+
+  styles.forEach((style, index) => {
+    const dot = document.createElement("button");
+
+    dot.type = "button";
+
+    dot.setAttribute(
+      "aria-label",
+      `ดูสไตล์ที่ ${index + 1}: ${style.name}`
+    );
+
+    dot.setAttribute(
+      "aria-current",
+      String(index === currentIndex)
+    );
+
+    dot.addEventListener("click", () => {
+      currentIndex = index;
+      renderStyle();
+    });
+
+    progress.appendChild(dot);
+  });
+
+  previousButton.disabled = currentIndex === 0;
+  nextButton.disabled = currentIndex === total - 1;
+}
 
     progress.innerHTML = "";
     styles.forEach((style, index) => {
