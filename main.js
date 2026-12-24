@@ -67,10 +67,10 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Photocard": [
       {
-        name: "Idol Cute",
-        tags: "IDOL · CUTE · SPARKLE",
-        description: "สไตล์น่ารักสำหรับแฟนเมด เน้นกรอบ ตัวอักษร และของตกแต่งเล็ก ๆ ที่ช่วยเสริมภาพศิลปิน",
-        image: ""
+        name: "Otome game style card",
+        tags: "คู่ชิป · Japanese · Game",
+        description: "การ์ดเกมจีบหนุ่มที่สามารถดีไซน์ได้ทั้งแบบ คู่ชิป หรือ เรา × ศิลปิน ♡ มีสถานการณ์น่ารัก ๆ ให้เลือกตอบ พร้อมแสดงสถานะความรักของศิลปิน เหมือนได้เล่นเกมจีบหนุ่มผ่านการ์ดจริง ๆ  เค้าแนะนำให้ทำเป็น คู่ชิป แล้วออกแบบให้ทั้งสองใบเชื่อมกัน จะได้ฟีลเหมือนตัวละครกำลังจีบกันเอง เก๋ปะะะ นี่ว่าเก๋",
+        image: "images/photocard_sy1"
       },
       {
         name: "Elegant",
@@ -103,25 +103,25 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "จัดองค์ประกอบแบบ Editorial เน้น Typography และภาพหลัก ให้ผลงานดูโดดเด่นและมีคาแรกเตอร์",
         image: ""
       },
-      {
-        name: "Minimal",
-        tags: "MINIMAL · CLEAN · MODERN",
-        description: "เรียบง่าย ใช้พื้นที่ว่างและองค์ประกอบเท่าที่จำเป็น เพื่อให้ข้อมูลอ่านง่ายและดูเป็นระเบียบ",
-        image: ""
-      },
-      {
-        name: "Dark Fantasy",
-        tags: "DARK · DRAMATIC · FANTASY",
-        description: "โทนเข้ม เพิ่มแสงเงาและองค์ประกอบแฟนตาซี ให้ความรู้สึกลึกลับและมีมิติ",
-        image: ""
-      },
-      {
-        name: "Pop Graphic",
-        tags: "POP · BOLD · COLORFUL",
-        description: "ใช้สีและกราฟิกที่โดดเด่น ตัวอักษรขนาดใหญ่ และองค์ประกอบที่ดึงสายตา",
-        image: ""
-      }
-    ],
+     // {
+        //name: "Minimal",
+        //tags: "MINIMAL · CLEAN · MODERN",
+        //description: "เรียบง่าย ใช้พื้นที่ว่างและองค์ประกอบเท่าที่จำเป็น เพื่อให้ข้อมูลอ่านง่ายและดูเป็นระเบียบ",
+        //image: ""
+      //},
+      //{
+       // name: "Dark Fantasy",
+        //tags: "DARK · DRAMATIC · FANTASY",
+        //description: "โทนเข้ม เพิ่มแสงเงาและองค์ประกอบแฟนตาซี ให้ความรู้สึกลึกลับและมีมิติ",
+        //image: ""
+      //},
+      //{
+        //name: "Pop Graphic",
+        //tags: "POP · BOLD · COLORFUL",
+        //description: "ใช้สีและกราฟิกที่โดดเด่น ตัวอักษรขนาดใหญ่ และองค์ประกอบที่ดึงสายตา",
+       // image: ""
+      //}
+    //],
 
 
     // -----------------------------------------
@@ -134,19 +134,19 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "ตัวอักษรเด่น อ่านง่ายจากระยะไกล ใช้สีสดและของตกแต่งน่ารัก",
         image: ""
       },
-      {
-        name: "Dreamy",
-        tags: "DREAMY · SOFT · PASTEL",
-        description: "ใช้สีพาสเทลและองค์ประกอบฟุ้ง ๆ ให้ข้อความดูนุ่มนวลและโดดเด่น",
-        image: ""
-      },
-      {
-        name: "Bold Typography",
-        tags: "BOLD · TYPE · STRONG",
-        description: "เน้น Typography เป็นหลัก ใช้ตัวอักษรขนาดใหญ่และการจัดวางที่ชัดเจน",
-        image: ""
-      }
-    ],
+      //{
+       // name: "Dreamy",
+        //tags: "DREAMY · SOFT · PASTEL",
+        //description: "ใช้สีพาสเทลและองค์ประกอบฟุ้ง ๆ ให้ข้อความดูนุ่มนวลและโดดเด่น",
+        //image: ""
+      //},
+      //{
+        //name: "Bold Typography",
+        //tags: "BOLD · TYPE · STRONG",
+        //description: "เน้น Typography เป็นหลัก ใช้ตัวอักษรขนาดใหญ่และการจัดวางที่ชัดเจน",
+        //image: ""
+      //}
+    //],
 
 
     // -----------------------------------------
@@ -215,13 +215,13 @@ document.addEventListener("DOMContentLoaded", () => {
         description: "เหมาะกับงานวันเกิดและอีเวนต์แฟนเมด เน้นภาพศิลปินและรายละเอียดของงาน",
         image: ""
       },
-      {
-        name: "Dreamy Cafe",
-        tags: "DREAMY · SOFT · PASTEL",
-        description: "โทนละมุน เพิ่มดวงดาว เมฆ และองค์ประกอบฟุ้งฝันให้บรรยากาศดูนุ่มนวล",
-        image: ""
-      }
-    ],
+     // {
+        //name: "Dreamy Cafe",
+       // tags: "DREAMY · SOFT · PASTEL",
+       // description: "โทนละมุน เพิ่มดวงดาว เมฆ และองค์ประกอบฟุ้งฝันให้บรรยากาศดูนุ่มนวล",
+        //image: ""
+      //}
+    //],
 
 
     // -----------------------------------------
