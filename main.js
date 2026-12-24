@@ -245,4 +245,13 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
   });
+
+  // Optional image slots for urgent-work examples.
+  document.querySelectorAll(".urgent-image-slot img").forEach(image => {
+    const slot = image.parentElement;
+    const hideIfMissing = () => { image.style.display = "none"; };
+    image.addEventListener("error", hideIfMissing);
+    if (image.complete && image.naturalWidth === 0) hideIfMissing();
+    image.addEventListener("load", () => slot.classList.add("has-image"));
+  });
 });
