@@ -1,1 +1,205 @@
-<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Customer Works — Cream s♡︎da</title><link rel="stylesheet" href="style.css"></head><body><div class="star-field"></div><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-fallback">Cream <span>s♡︎da</span></span></a><nav class="main-nav" id="mainNav"><a href="index.html">HOME</a><a href="customer-work.html">CUSTOMER WORK</a><a href="working-process.html">WORKING PROCESS</a><a href="index.html#price">PRICE</a><a href="index.html#contact">CONTACT</a></nav><div class="header-actions"><button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู"><span></span><span></span><span></span></button></div></div></header><main><section class="section section-tinted standalone-page"><div class="container"><a class="back-link" href="index.html">← BACK TO HOME</a><div class="section-heading"><div><p class="eyebrow">MADE WITH LOVE FOR OUR CLIENTS</p><h2>Customer <span>Works</span></h2></div><p class="section-description">ผลงานจริงจากลูกค้า ขอบคุณทุกคนที่ไว้วางใจ Cream s♡︎da นะคะ ♡</p></div><div class="customer-work-grid"><article class="customer-work-card"><div class="customer-work-image"><img src="images/customer-work-01.jpg" alt="Customer work 1"><span>เพิ่มรูปผลงานจริงได้ที่<br><small>images/customer-work-01.jpg</small></span></div><div class="customer-work-info"><p class="eyebrow">CUSTOMER PROJECT · 01</p><h3>Project Name</h3><p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p></div></article><article class="customer-work-card"><div class="customer-work-image"><img src="images/customer-work-02.jpg" alt="Customer work 2"><span>เพิ่มรูปผลงานจริงได้ที่<br><small>images/customer-work-02.jpg</small></span></div><div class="customer-work-info"><p class="eyebrow">CUSTOMER PROJECT · 02</p><h3>Project Name</h3><p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p></div></article><article class="customer-work-card"><div class="customer-work-image"><img src="images/customer-work-03.jpg" alt="Customer work 3"><span>เพิ่มรูปผลงานจริงได้ที่<br><small>images/customer-work-03.jpg</small></span></div><div class="customer-work-info"><p class="eyebrow">CUSTOMER PROJECT · 03</p><h3>Project Name</h3><p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p></div></article><article class="customer-work-card"><div class="customer-work-image"><img src="images/customer-work-04.jpg" alt="Customer work 4"><span>เพิ่มรูปผลงานจริงได้ที่<br><small>images/customer-work-04.jpg</small></span></div><div class="customer-work-info"><p class="eyebrow">CUSTOMER PROJECT · 04</p><h3>Project Name</h3><p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p></div></article><article class="customer-work-card"><div class="customer-work-image"><img src="images/customer-work-05.jpg" alt="Customer work 5"><span>เพิ่มรูปผลงานจริงได้ที่<br><small>images/customer-work-05.jpg</small></span></div><div class="customer-work-info"><p class="eyebrow">CUSTOMER PROJECT · 05</p><h3>Project Name</h3><p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p></div></article><article class="customer-work-card"><div class="customer-work-image"><img src="images/customer-work-06.jpg" alt="Customer work 6"><span>เพิ่มรูปผลงานจริงได้ที่<br><small>images/customer-work-06.jpg</small></span></div><div class="customer-work-info"><p class="eyebrow">CUSTOMER PROJECT · 06</p><h3>Project Name</h3><p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p></div></article></div><p class="customer-page-note">เพิ่มการ์ดผลงานได้โดยคัดลอก <code>article.customer-work-card</code> แล้วเปลี่ยนชื่อไฟล์รูปและรายละเอียด</p></div></section></main><footer class="site-footer"><div class="container footer-inner"><span>Cream s♡︎da · GRAPHIC DESIGN STUDIO</span><span>© 2027</span></div></footer><script>const t=document.getElementById('navToggle'),n=document.getElementById('mainNav');t?.addEventListener('click',()=>{let o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',String(o))});n?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('is-open')));document.querySelectorAll('.customer-work-image img').forEach(i=>{const s=i.parentElement;const hide=()=>i.style.display='none';i.addEventListener('error',hide);if(i.complete&&!i.naturalWidth)hide();i.addEventListener('load',()=>s.classList.add('has-image'))});</script></body></html>
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Works — Cream s♡︎da</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="star-field"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html">
+        <span class="brand-fallback">Cream <span>s♡︎da</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">HOME</a>
+        <a href="working-process.html">WORKING PROCESS</a>
+        <a href="index.html#CreamSoda%20Design">CREAM SODA DESIGN</a>
+        <a href="index.html#price">PRICE</a>
+        <a href="index.html#about">ABOUT</a>
+        <a href="index.html#contact">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="nav-toggle" id="navToggle"
+          type="button"
+          aria-label="เปิดเมนู"
+          aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <section class="section section-tinted standalone-page">
+      <div class="container">
+
+        <a class="back-link" href="index.html">
+          ← BACK TO HOME
+        </a>
+
+        <!-- PAGE HEADING -->
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MADE WITH LOVE FOR OUR CLIENTS</p>
+            <h2>Customer <span>Works</span></h2>
+          </div>
+
+          <p class="section-description">
+            ผลงานจริงจากลูกค้า ขอบคุณทุกคนที่ไว้วางใจ Cream s♡︎da นะคะ ♡
+          </p>
+        </div>
+
+        <!-- CUSTOMER WORKS -->
+        <div class="customer-work-grid">
+
+          <article class="customer-work-card">
+            <div class="customer-work-image">
+              <img src="images/customer-work-01.jpg" alt="Customer work 1">
+              <span>เพิ่มรูปผลงานจริงได้ที่<br>
+                <small>images/customer-work-01.jpg</small>
+              </span>
+            </div>
+            <div class="customer-work-info">
+              <p class="eyebrow">CUSTOMER PROJECT · 01</p>
+              <h3>Project Name</h3>
+              <p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p>
+            </div>
+          </article>
+
+          <article class="customer-work-card">
+            <div class="customer-work-image">
+              <img src="images/customer-work-02.jpg" alt="Customer work 2">
+              <span>เพิ่มรูปผลงานจริงได้ที่<br>
+                <small>images/customer-work-02.jpg</small>
+              </span>
+            </div>
+            <div class="customer-work-info">
+              <p class="eyebrow">CUSTOMER PROJECT · 02</p>
+              <h3>Project Name</h3>
+              <p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p>
+            </div>
+          </article>
+
+          <article class="customer-work-card">
+            <div class="customer-work-image">
+              <img src="images/customer-work-03.jpg" alt="Customer work 3">
+              <span>เพิ่มรูปผลงานจริงได้ที่<br>
+                <small>images/customer-work-03.jpg</small>
+              </span>
+            </div>
+            <div class="customer-work-info">
+              <p class="eyebrow">CUSTOMER PROJECT · 03</p>
+              <h3>Project Name</h3>
+              <p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p>
+            </div>
+          </article>
+
+          <article class="customer-work-card">
+            <div class="customer-work-image">
+              <img src="images/customer-work-04.jpg" alt="Customer work 4">
+              <span>เพิ่มรูปผลงานจริงได้ที่<br>
+                <small>images/customer-work-04.jpg</small>
+              </span>
+            </div>
+            <div class="customer-work-info">
+              <p class="eyebrow">CUSTOMER PROJECT · 04</p>
+              <h3>Project Name</h3>
+              <p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p>
+            </div>
+          </article>
+
+          <article class="customer-work-card">
+            <div class="customer-work-image">
+              <img src="images/customer-work-05.jpg" alt="Customer work 5">
+              <span>เพิ่มรูปผลงานจริงได้ที่<br>
+                <small>images/customer-work-05.jpg</small>
+              </span>
+            </div>
+            <div class="customer-work-info">
+              <p class="eyebrow">CUSTOMER PROJECT · 05</p>
+              <h3>Project Name</h3>
+              <p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p>
+            </div>
+          </article>
+
+          <article class="customer-work-card">
+            <div class="customer-work-image">
+              <img src="images/customer-work-06.jpg" alt="Customer work 6">
+              <span>เพิ่มรูปผลงานจริงได้ที่<br>
+                <small>images/customer-work-06.jpg</small>
+              </span>
+            </div>
+            <div class="customer-work-info">
+              <p class="eyebrow">CUSTOMER PROJECT · 06</p>
+              <h3>Project Name</h3>
+              <p>ใส่รายละเอียดงานหรือชื่อลูกค้าได้ตรงนี้</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="customer-page-note">
+          เพิ่มการ์ดผลงานได้โดยคัดลอก
+          <code>article.customer-work-card</code>
+          แล้วเปลี่ยนชื่อไฟล์รูปและรายละเอียด
+        </p>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Cream s♡︎da · GRAPHIC DESIGN STUDIO</span>
+      <span>© 2027</span>
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const t = document.getElementById('navToggle');
+    const n = document.getElementById('mainNav');
+
+    t?.addEventListener('click', () => {
+      let o = n.classList.toggle('is-open');
+      t.setAttribute('aria-expanded', String(o));
+    });
+
+    n?.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        n.classList.remove('is-open');
+        t?.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.querySelectorAll('.customer-work-image img').forEach(i => {
+      const s = i.parentElement;
+      const hide = () => i.style.display = 'none';
+
+      i.addEventListener('error', hide);
+
+      if (i.complete && !i.naturalWidth) hide();
+
+      i.addEventListener('load', () => {
+        s.classList.add('has-image');
+      });
+    });
+  </script>
+
+</body>
+</html>
