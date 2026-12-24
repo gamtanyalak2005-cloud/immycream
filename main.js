@@ -427,112 +427,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   // =========================================
-  // COMING SOON
-  // =========================================
-
-  function comingSoonMarkup(name) {
-    return `
-      <div class="coming-soon-full">
-        <span class="coming-soon-star">✦</span>
-        <strong>COMING SOON</strong>
-        <small>${name}</small>
-        <p>
-          THIS STYLE IS CURRENTLY<br>
-          UNDER DEVELOPMENT
-        </p>
-      </div>
-    `;
-  }
-
-
-  // =========================================
-  // RENDER STYLE
-  // =========================================
-
-  function renderStyle() {
-  const styles = currentStyles();
-  if (!styles.length) return;
-
-  const item = styles[currentIndex];
-  const total = styles.length;
-  const number = String(currentIndex + 1).padStart(2, "0");
-  const totalText = String(total).padStart(2, "0");
-
-  // กลับสู่โหมดปกติก่อนทุกครั้ง
-  styleModal.classList.remove("coming-soon-mode");
-
-  // ข้อมูลเดิมของหน้า Style
-  styleTitle.textContent = currentCategory.toUpperCase();
-  slideKicker.textContent = `STYLE ${number}`;
-  slideName.textContent = item.name;
-  slideTags.textContent = item.tags || "";
-  slideDescription.textContent = item.description || "";
-  counter.textContent = `${number} / ${totalText}`;
-
-  // -----------------------------------------
-  // รูปตัวอย่าง
-  // -----------------------------------------
-
-  slideImage.innerHTML = "";
-
-  if (item.image) {
-    const image = document.createElement("img");
-
-    image.src = item.image;
-    image.alt = `${currentCategory} - ${item.name}`;
-
-    // ถ้ามี path แต่รูปโหลดไม่ได้
-    // ให้แสดง Coming Soon
-    image.onerror = () => {
-      styleModal.classList.add("coming-soon-mode");
-      slideImage.innerHTML = comingSoonMarkup(item.name);
-    };
-
-    slideImage.appendChild(image);
-
-  } else {
-    // ยังไม่มีรูป
-    styleModal.classList.add("coming-soon-mode");
-    slideImage.innerHTML = comingSoonMarkup(item.name);
-  }
-
-  // -----------------------------------------
-  // จุดด้านล่าง
-  // -----------------------------------------
-
-  progress.innerHTML = "";
-
-  styles.forEach((style, index) => {
-    const dot = document.createElement("button");
-
-    dot.type = "button";
-
-    dot.setAttribute(
-      "aria-label",
-      `ดูสไตล์ที่ ${index + 1}: ${style.name}`
-    );
-
-    dot.setAttribute(
-      "aria-current",
-      String(index === currentIndex)
-    );
-
-    dot.addEventListener("click", () => {
-      currentIndex = index;
-      renderStyle();
-    });
-
-    progress.appendChild(dot);
-  });
-
-  // -----------------------------------------
-  // ปุ่มก่อนหน้า / ถัดไป
-  // -----------------------------------------
-
-  previousButton.disabled = currentIndex === 0;
-  nextButton.disabled = currentIndex === total - 1;
-}
-
+// COMING SOON
+// =========================================
 
 function comingSoonMarkup(name) {
   return `
@@ -552,6 +448,123 @@ function comingSoonMarkup(name) {
 }
 
 
+// =========================================
+// RENDER STYLE
+// =========================================
+
+function renderStyle() {
+  const styles = currentStyles();
+
+  if (!styles.length) return;
+
+  const item = styles[currentIndex];
+
+  const total = styles.length;
+  const number = String(currentIndex + 1).padStart(2, "0");
+  const totalText = String(total).padStart(2, "0");
+
+
+  // -----------------------------------------
+  // ข้อมูลของ Style
+  // -----------------------------------------
+
+  styleTitle.textContent = currentCategory.toUpperCase();
+
+  slideKicker.textContent = `STYLE ${number}`;
+
+  slideName.textContent = item.name;
+
+  slideTags.textContent = item.tags || "";
+
+  // สำคัญมาก — คำอธิบายต้องแสดงตลอด
+  slideDescription.textContent = item.description || "";
+
+  counter.textContent = `${number} / ${totalText}`;
+
+
+  // -----------------------------------------
+  // รูปตัวอย่าง
+  // -----------------------------------------
+
+  slideImage.innerHTML = "";
+
+
+  if (item.image) {
+
+    const image = document.createElement("img");
+
+    image.src = item.image;
+
+    image.alt = `${currentCategory} - ${item.name}`;
+
+
+    // ถ้ามี path แต่รูปโหลดไม่ได้
+    // แสดง Coming Soon เฉพาะช่องรูป
+    image.onerror = () => {
+
+      slideImage.innerHTML = comingSoonMarkup(item.name);
+
+    };
+
+
+    slideImage.appendChild(image);
+
+
+  } else {
+
+    // ยังไม่มีรูป
+    // แสดง Coming Soon เฉพาะช่องรูป
+    slideImage.innerHTML = comingSoonMarkup(item.name);
+
+  }
+
+
+  // -----------------------------------------
+  // จุดด้านล่าง
+  // -----------------------------------------
+
+  progress.innerHTML = "";
+
+  styles.forEach((style, index) => {
+
+    const dot = document.createElement("button");
+
+    dot.type = "button";
+
+    dot.setAttribute(
+      "aria-label",
+      `ดูสไตล์ที่ ${index + 1}: ${style.name}`
+    );
+
+    dot.setAttribute(
+      "aria-current",
+      String(index === currentIndex)
+    );
+
+
+    dot.addEventListener("click", () => {
+
+      currentIndex = index;
+
+      renderStyle();
+
+    });
+
+
+    progress.appendChild(dot);
+
+  });
+
+
+  // -----------------------------------------
+  // ปุ่มก่อนหน้า / ถัดไป
+  // -----------------------------------------
+
+  previousButton.disabled = currentIndex === 0;
+
+  nextButton.disabled = currentIndex === total - 1;
+
+}
   // =========================================
   // OPEN STYLE
   // =========================================
