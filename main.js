@@ -1,8 +1,12 @@
 // =========================================
 // Cream s♡︎da — Website interactions
 // =========================================
+
 document.addEventListener("DOMContentLoaded", () => {
+
+  // -----------------------------------------
   // Mobile navigation
+  // -----------------------------------------
   const navToggle = document.getElementById("navToggle");
   const mainNav = document.getElementById("mainNav");
 
@@ -20,22 +24,22 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-    // -----------------------------------------
-  // STYLE DATA — เพิ่ม/ลดสไตล์และคำอธิบายได้ตรงนี้
-  // image ใส่ path รูป เช่น "images/styles/postcard-pastel.jpg"
-  // -----------------------------------------
+
+  // =========================================
+  // STYLE DATA
+  // =========================================
 
   const STYLE_DATA = {
 
-    // =========================================
+    // -----------------------------------------
     // POSTCARD
-    // =========================================
+    // -----------------------------------------
     "Postcard": [
       {
-        name: "japanese magazine",
+        name: "Pastel Kawaii",
         tags: "SWEET · CUTE · PASTEL",
-        description: "น้องทำได้หลายสไตล์ ไม่มีซ้ำแน่นอน! จะหวาน ๆ น่ารัก สดใส หรือเท่ ๆ ก็ปรับให้เข้ากับคาแรกเตอร์ของแต่ละคนได้หมดเลยดีไซน์สามารถใส่รูปได้หลายรูป พร้อมตกแต่งด้วยข้อความและของจุกจิกน่ารัก ๆ ✿ หรืออยากใส่ ชื่อ / ฉายา / ปีเกิด / คำพูด / ประโยคน่ารัก ๆ หรือข้อความที่มีความหมายกับเมนของทกคนก็ใส่ได้เลยยเหมาะมากสำหรับคนที่อยากได้งานฟีลญี่ปุ่นญี่ใจ",
-        image: "images/postcard_sy3.jpg"
+        description: "โทนสีพาสเทลหวาน ๆ เน้นความน่ารัก ใช้ดาว หัวใจ ริบบิ้น และของตกแต่งเล็ก ๆ ให้ภาพดูสดใส",
+        image: ""
       },
       {
         name: "Dreamy Angel",
@@ -58,9 +62,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // PHOTOCARD
-    // =========================================
+    // -----------------------------------------
     "Photocard": [
       {
         name: "Idol Cute",
@@ -89,9 +93,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // POSTER
-    // =========================================
+    // -----------------------------------------
     "Poster": [
       {
         name: "Editorial",
@@ -120,9 +124,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // SLOGAN
-    // =========================================
+    // -----------------------------------------
     "Slogan": [
       {
         name: "Cute Pop",
@@ -145,9 +149,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // STICKER A6
-    // =========================================
+    // -----------------------------------------
     "Sticker A6": [
       {
         name: "Kawaii",
@@ -170,9 +174,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // STICKER DIE-CUT
-    // =========================================
+    // -----------------------------------------
     "Sticker Die-cut": [
       {
         name: "Cute Character",
@@ -195,9 +199,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // CUP SLEEVE
-    // =========================================
+    // -----------------------------------------
     "Cup Sleeve": [
       {
         name: "Cafe Kawaii",
@@ -220,9 +224,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // PAPER BAG
-    // =========================================
+    // -----------------------------------------
     "Paper Bag": [
       {
         name: "Cute Brand",
@@ -245,9 +249,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // UCHIWA
-    // =========================================
+    // -----------------------------------------
     "Uchiwa": [
       {
         name: "Kawaii Idol",
@@ -270,9 +274,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // OTHER MERCHANDISE
-    // =========================================
+    // -----------------------------------------
     "Other Merchandise": [
       {
         name: "Cute Merchandise",
@@ -295,9 +299,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // HEADER / COVER
-    // =========================================
+    // -----------------------------------------
     "Header / Cover": [
       {
         name: "Pastel Cute",
@@ -320,9 +324,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // LED SCREEN
-    // =========================================
+    // -----------------------------------------
     "LED Screen": [
       {
         name: "Concert Pop",
@@ -345,9 +349,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // PREVIEW
-    // =========================================
+    // -----------------------------------------
     "Preview": [
       {
         name: "Clean Preview",
@@ -370,9 +374,9 @@ document.addEventListener("DOMContentLoaded", () => {
     ],
 
 
-    // =========================================
+    // -----------------------------------------
     // OTHER DIGITAL GRAPHIC
-    // =========================================
+    // -----------------------------------------
     "Other Digital Graphic": [
       {
         name: "Kawaii Digital",
@@ -396,7 +400,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   };
 
-  // Style preview slider
+
+  // =========================================
+  // STYLE PREVIEW SLIDER
+  // =========================================
+
   const styleModal = document.getElementById("styleModal");
   const styleTitle = document.getElementById("styleModalTitle");
   const slideImage = document.getElementById("styleSlideImage");
@@ -412,229 +420,493 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentCategory = "";
   let currentIndex = 0;
 
+
   function currentStyles() {
     return STYLE_DATA[currentCategory] || [];
   }
 
-  function renderStyle() {
-  const styles = currentStyles();
-  if (!styles.length) return;
-
-  const item = styles[currentIndex];
-  const total = styles.length;
-  const number = String(currentIndex + 1).padStart(2, "0");
-  const totalText = String(total).padStart(2, "0");
 
   // =========================================
-  // COMING SOON MODE
-  // ถ้ายังไม่มีรูป → เต็มหน้าต่าง
+  // COMING SOON
   // =========================================
-  if (!item.image) {
-    styleModal.classList.add("coming-soon-mode");
 
-    slideImage.innerHTML = `
+  function comingSoonMarkup(name) {
+    return `
       <div class="coming-soon-full">
-        <span>✦</span>
+        <span class="coming-soon-star">✦</span>
         <strong>COMING SOON</strong>
-        <small>${item.name}</small>
-        <p>THIS STYLE IS CURRENTLY<br>UNDER DEVELOPMENT</p>
+        <small>${name}</small>
+        <p>
+          THIS STYLE IS CURRENTLY<br>
+          UNDER DEVELOPMENT
+        </p>
       </div>
     `;
-
-    return;
   }
 
+
   // =========================================
-  // NORMAL MODE
-  // ถ้ามีรูป → กลับมาเป็นหน้าปกติ
+  // RENDER STYLE
   // =========================================
-  styleModal.classList.remove("coming-soon-mode");
 
-  styleTitle.textContent = currentCategory.toUpperCase();
-  slideKicker.textContent = `STYLE ${number}`;
-  slideName.textContent = item.name;
-  slideTags.textContent = item.tags || "";
-  slideDescription.textContent = item.description || "";
-  counter.textContent = `${number} / ${totalText}`;
+  function renderStyle() {
 
-  slideImage.innerHTML = "";
+    const styles = currentStyles();
 
-  const image = document.createElement("img");
-  image.src = item.image;
-  image.alt = `${currentCategory} - ${item.name}`;
+    if (!styles.length) return;
 
-  image.onerror = () => {
-    styleModal.classList.add("coming-soon-mode");
+    const item = styles[currentIndex];
 
-    slideImage.innerHTML = `
-      <div class="coming-soon-full">
-        <span>✦</span>
-        <strong>COMING SOON</strong>
-        <small>${item.name}</small>
-        <p>THIS STYLE IS CURRENTLY<br>UNDER DEVELOPMENT</p>
-      </div>
-    `;
-  };
+    const total = styles.length;
+    const number = String(currentIndex + 1).padStart(2, "0");
+    const totalText = String(total).padStart(2, "0");
 
-  slideImage.appendChild(image);
 
-  progress.innerHTML = "";
+    // -----------------------------------------
+    // ทุกครั้งที่เปลี่ยน Style
+    // ให้กลับเป็นหน้าปกติก่อน
+    // -----------------------------------------
 
-  styles.forEach((style, index) => {
-    const dot = document.createElement("button");
+    styleModal.classList.remove("coming-soon-mode");
 
-    dot.type = "button";
 
-    dot.setAttribute(
-      "aria-label",
-      `ดูสไตล์ที่ ${index + 1}: ${style.name}`
-    );
+    // -----------------------------------------
+    // ข้อมูลหน้าปกติ
+    // -----------------------------------------
 
-    dot.setAttribute(
-      "aria-current",
-      String(index === currentIndex)
-    );
+    styleTitle.textContent = currentCategory.toUpperCase();
 
-    dot.addEventListener("click", () => {
-      currentIndex = index;
-      renderStyle();
-    });
+    slideKicker.textContent = `STYLE ${number}`;
 
-    progress.appendChild(dot);
-  });
+    slideName.textContent = item.name;
 
-  previousButton.disabled = currentIndex === 0;
-  nextButton.disabled = currentIndex === total - 1;
-}
+    slideTags.textContent = item.tags || "";
+
+    slideDescription.textContent = item.description || "";
+
+    counter.textContent = `${number} / ${totalText}`;
+
+
+    // -----------------------------------------
+    // รูป
+    // -----------------------------------------
+
+    slideImage.innerHTML = "";
+
+
+    // มีรูปแล้ว
+    if (item.image) {
+
+      const image = document.createElement("img");
+
+      image.src = item.image;
+
+      image.alt = `${currentCategory} - ${item.name}`;
+
+
+      // ถ้ารูปหาไม่เจอ
+      // ให้กลายเป็น Coming Soon
+      image.onerror = () => {
+
+        styleModal.classList.add("coming-soon-mode");
+
+        slideImage.innerHTML = comingSoonMarkup(item.name);
+
+      };
+
+
+      slideImage.appendChild(image);
+
+
+    }
+
+    // ยังไม่มีรูป
+    else {
+
+      styleModal.classList.add("coming-soon-mode");
+
+      slideImage.innerHTML = comingSoonMarkup(item.name);
+
+    }
+
+
+    // -----------------------------------------
+    // จุดด้านล่าง
+    // -----------------------------------------
 
     progress.innerHTML = "";
+
+
     styles.forEach((style, index) => {
+
       const dot = document.createElement("button");
+
       dot.type = "button";
-      dot.setAttribute("aria-label", `ดูสไตล์ที่ ${index + 1}: ${style.name}`);
-      dot.setAttribute("aria-current", String(index === currentIndex));
+
+      dot.setAttribute(
+        "aria-label",
+        `ดูสไตล์ที่ ${index + 1}: ${style.name}`
+      );
+
+      dot.setAttribute(
+        "aria-current",
+        String(index === currentIndex)
+      );
+
+
       dot.addEventListener("click", () => {
+
         currentIndex = index;
+
         renderStyle();
+
       });
+
+
       progress.appendChild(dot);
+
     });
+
+
+    // -----------------------------------------
+    // ปุ่มก่อนหน้า / ถัดไป
+    // -----------------------------------------
 
     previousButton.disabled = currentIndex === 0;
+
     nextButton.disabled = currentIndex === total - 1;
+
   }
 
-  function fallbackMarkup(name) {
-  return `
-    <div class="style-image-fallback coming-soon">
-      <span class="coming-star">✦</span>
-      <strong>COMING SOON</strong>
-      <small>${name}</small>
-      <p>THIS STYLE IS CURRENTLY<br>UNDER DEVELOPMENT</p>
-    </div>`;
-}
+
+  // =========================================
+  // OPEN STYLE
+  // =========================================
 
   function openStyle(category) {
+
     currentCategory = category;
+
     currentIndex = 0;
+
     renderStyle();
+
     styleModal.classList.add("is-open");
-    styleModal.setAttribute("aria-hidden", "false");
+
+    styleModal.setAttribute(
+      "aria-hidden",
+      "false"
+    );
+
     document.body.classList.add("modal-open");
+
   }
+
+
+  // =========================================
+  // CLOSE STYLE
+  // =========================================
 
   function closeStyle() {
+
     styleModal.classList.remove("is-open");
-    styleModal.setAttribute("aria-hidden", "true");
+
+    styleModal.classList.remove("coming-soon-mode");
+
+    styleModal.setAttribute(
+      "aria-hidden",
+      "true"
+    );
+
     document.body.classList.remove("modal-open");
+
   }
 
-  document.querySelectorAll(".style-view-btn").forEach(button => {
-    button.addEventListener("click", () => {
-      openStyle(button.dataset.styleName || "Postcard");
+
+  // =========================================
+  // VIEW STYLE BUTTON
+  // =========================================
+
+  document
+    .querySelectorAll(".style-view-btn")
+    .forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        openStyle(
+          button.dataset.styleName || "Postcard"
+        );
+
+      });
+
     });
-  });
+
+
+  // =========================================
+  // PREVIOUS
+  // =========================================
 
   previousButton.addEventListener("click", () => {
+
     if (currentIndex > 0) {
+
       currentIndex -= 1;
+
       renderStyle();
+
     }
+
   });
+
+
+  // =========================================
+  // NEXT
+  // =========================================
 
   nextButton.addEventListener("click", () => {
-    if (currentIndex < currentStyles().length - 1) {
+
+    if (
+      currentIndex <
+      currentStyles().length - 1
+    ) {
+
       currentIndex += 1;
+
       renderStyle();
+
     }
+
   });
 
-  document.getElementById("styleModalClose").addEventListener("click", closeStyle);
+
+  // =========================================
+  // CLOSE BUTTON
+  // =========================================
+
+  document
+    .getElementById("styleModalClose")
+    .addEventListener("click", closeStyle);
+
+
+  // คลิกพื้นหลังเพื่อปิด
   styleModal.addEventListener("click", event => {
-    if (event.target === styleModal) closeStyle();
+
+    if (event.target === styleModal) {
+
+      closeStyle();
+
+    }
+
   });
 
-  // Booking agreement popup
-  const bookingModal = document.getElementById("bookingModal");
-  const agreementBox = document.getElementById("agreementBox");
+
+  // =========================================
+  // BOOKING AGREEMENT POPUP
+  // =========================================
+
+  const bookingModal =
+    document.getElementById("bookingModal");
+
+  const agreementBox =
+    document.getElementById("agreementBox");
+
 
   if (agreementBox) {
+
     agreementBox.innerHTML = `
       <ol>
-        <li>กรุณาระบุประเภทงาน ขนาด และรายละเอียดที่ต้องการให้ชัดเจนก่อนเริ่มงาน</li>
-        <li>ราคาอาจเปลี่ยนแปลงตามรายละเอียด ความซับซ้อน และขอบเขตการใช้งาน</li>
-        <li>งานเร่งด่วนและงานเพื่อการค้าอาจมีค่าใช้จ่ายเพิ่มเติมตามเงื่อนไขของร้าน</li>
-        <li>กรุณาตรวจสอบข้อความและรายละเอียดทั้งหมดก่อนยืนยันแบบ</li>
-      </ol>`;
+        <li>
+          กรุณาระบุประเภทงาน ขนาด และรายละเอียด
+          ที่ต้องการให้ชัดเจนก่อนเริ่มงาน
+        </li>
+
+        <li>
+          ราคาอาจเปลี่ยนแปลงตามรายละเอียด
+          ความซับซ้อน และขอบเขตการใช้งาน
+        </li>
+
+        <li>
+          งานเร่งด่วนและงานเพื่อการค้า
+          อาจมีค่าใช้จ่ายเพิ่มเติมตามเงื่อนไขของร้าน
+        </li>
+
+        <li>
+          กรุณาตรวจสอบข้อความและรายละเอียดทั้งหมด
+          ก่อนยืนยันแบบ
+        </li>
+      </ol>
+    `;
+
   }
+
 
   function closeBooking() {
+
     bookingModal.classList.remove("is-open");
-    bookingModal.setAttribute("aria-hidden", "true");
+
+    bookingModal.setAttribute(
+      "aria-hidden",
+      "true"
+    );
+
     document.body.classList.remove("modal-open");
+
   }
 
-  document.querySelectorAll("[data-booking-open]").forEach(button => {
-    button.addEventListener("click", () => {
-      bookingModal.classList.add("is-open");
-      bookingModal.setAttribute("aria-hidden", "false");
-      document.body.classList.add("modal-open");
+
+  document
+    .querySelectorAll("[data-booking-open]")
+    .forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        bookingModal.classList.add("is-open");
+
+        bookingModal.setAttribute(
+          "aria-hidden",
+          "false"
+        );
+
+        document.body.classList.add("modal-open");
+
+      });
+
     });
-  });
 
-  document.getElementById("bookingClose").addEventListener("click", closeBooking);
-  document.getElementById("cancelBooking").addEventListener("click", closeBooking);
+
+  document
+    .getElementById("bookingClose")
+    .addEventListener("click", closeBooking);
+
+
+  document
+    .getElementById("cancelBooking")
+    .addEventListener("click", closeBooking);
+
+
   bookingModal.addEventListener("click", event => {
-    if (event.target === bookingModal) closeBooking();
+
+    if (event.target === bookingModal) {
+
+      closeBooking();
+
+    }
+
   });
 
-  document.getElementById("acceptBooking").addEventListener("click", () => {
-    window.open("https://forms.gle/c3LGozuV6YFWErnX6");
-  });
+
+  document
+    .getElementById("acceptBooking")
+    .addEventListener("click", () => {
+
+      window.open(
+        "https://forms.gle/c3LGozuV6YFWErnX6"
+      );
+
+    });
+
+
+  // =========================================
+  // KEYBOARD
+  // =========================================
 
   document.addEventListener("keydown", event => {
+
+    // ESC
     if (event.key === "Escape") {
-      if (styleModal.classList.contains("is-open")) closeStyle();
-      if (bookingModal.classList.contains("is-open")) closeBooking();
+
+      if (
+        styleModal.classList.contains("is-open")
+      ) {
+
+        closeStyle();
+
+      }
+
+      if (
+        bookingModal.classList.contains("is-open")
+      ) {
+
+        closeBooking();
+
+      }
+
     }
-    if (styleModal.classList.contains("is-open")) {
-      if (event.key === "ArrowLeft" && currentIndex > 0) {
+
+
+    // ลูกศรซ้าย / ขวา
+    if (
+      styleModal.classList.contains("is-open")
+    ) {
+
+      if (
+        event.key === "ArrowLeft" &&
+        currentIndex > 0
+      ) {
+
         currentIndex -= 1;
+
         renderStyle();
+
       }
-      if (event.key === "ArrowRight" && currentIndex < currentStyles().length - 1) {
+
+
+      if (
+        event.key === "ArrowRight" &&
+        currentIndex <
+        currentStyles().length - 1
+      ) {
+
         currentIndex += 1;
+
         renderStyle();
+
       }
+
     }
+
   });
 
-  // Optional image slots for urgent-work examples.
-  document.querySelectorAll(".urgent-image-slot img").forEach(image => {
-    const slot = image.parentElement;
-    const hideIfMissing = () => { image.style.display = "none"; };
-    image.addEventListener("error", hideIfMissing);
-    if (image.complete && image.naturalWidth === 0) hideIfMissing();
-    image.addEventListener("load", () => slot.classList.add("has-image"));
-  });
+
+  // =========================================
+  // OPTIONAL IMAGE SLOTS
+  // =========================================
+
+  document
+    .querySelectorAll(".urgent-image-slot img")
+    .forEach(image => {
+
+      const slot = image.parentElement;
+
+      const hideIfMissing = () => {
+
+        image.style.display = "none";
+
+      };
+
+
+      image.addEventListener(
+        "error",
+        hideIfMissing
+      );
+
+
+      if (
+        image.complete &&
+        image.naturalWidth === 0
+      ) {
+
+        hideIfMissing();
+
+      }
+
+
+      image.addEventListener("load", () => {
+
+        slot.classList.add("has-image");
+
+      });
+
+    });
+
 });
