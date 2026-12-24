@@ -70,7 +70,7 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Otome game style card",
         tags: "คู่ชิป · Japanese · Game",
         description: "การ์ดเกมจีบหนุ่มที่สามารถดีไซน์ได้ทั้งแบบ คู่ชิป หรือ เรา × ศิลปิน ♡ มีสถานการณ์น่ารัก ๆ ให้เลือกตอบ พร้อมแสดงสถานะความรักของศิลปิน เหมือนได้เล่นเกมจีบหนุ่มผ่านการ์ดจริง ๆ  เค้าแนะนำให้ทำเป็น คู่ชิป แล้วออกแบบให้ทั้งสองใบเชื่อมกัน จะได้ฟีลเหมือนตัวละครกำลังจีบกันเอง เก๋ปะะะ นี่ว่าเก๋",
-        image: "images/photocard_sy1.jgp"
+        image: "images/postcard_sy2.jpg"
       },
       {
         name: "Elegant",
