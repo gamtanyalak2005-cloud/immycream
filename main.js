@@ -463,13 +463,14 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function fallbackMarkup(name) {
-    return `
-      <div class="style-image-fallback">
-        <span>✦</span>
-        <strong>${name}</strong>
-        <small>เพิ่มรูปผลงานจริงได้ใน STYLE_DATA ของ main.js</small>
-      </div>`;
-  }
+  return `
+    <div class="style-image-fallback coming-soon">
+      <span class="coming-star">✦</span>
+      <strong>COMING SOON</strong>
+      <small>${name}</small>
+      <p>THIS STYLE IS CURRENTLY<br>UNDER DEVELOPMENT</p>
+    </div>`;
+}
 
   function openStyle(category) {
     currentCategory = category;
