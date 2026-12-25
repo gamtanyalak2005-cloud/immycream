@@ -186,7 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       {
         name: "???",
-        tags: ",
+        tags: "",
         description: "???",
         image: ""
       },
@@ -232,19 +232,19 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       }
     ],
 
@@ -257,19 +257,19 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       }
     ],
 
@@ -281,13 +281,13 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "Y2K Pop",
@@ -387,19 +387,19 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       },
       {
         name: "???",
         tags: "",
         description: "???",
-        image: "
+        image: ""
       }
     ],
 
