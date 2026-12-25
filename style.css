@@ -3199,7 +3199,7 @@ h4 {
    COMMISSION QUEUE — Header popup
    ========================================= */
 .queue-trigger {
-display: none;
+  display: flex;
   width: 42px;
   height: 42px;
   padding: 9px;
@@ -3210,6 +3210,14 @@ display: none;
   font-weight: 800;
   white-space: nowrap;
   transition: .2s ease;
+  align-items: center;
+  justify-content: center;
+  order: 1;
+}
+
+.nav-toggle {
+  order: 2;
+}
 }
 }
 .queue-trigger:hover {
