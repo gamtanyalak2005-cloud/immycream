@@ -891,43 +891,54 @@ function renderStyle() {
   const queueOpen = document.getElementById("queueNoticeOpen");
   const queueClose = document.getElementById("queueNoticeClose");
 
-  const QUEUE_API_URL = "https://creamsoda-admin.littledesign.workers.dev/api/queue";
+  const queueStatus = queueModal?.querySelector(".queue-popup-status");
+  const queueNotice = queueModal?.querySelector(".queue-popup-notice p");
 
+  // แปลงวันที่จากฐานข้อมูลให้อ่านง่าย โดยไม่เลื่อนวันตาม timezone
   function formatQueueDate(value) {
-    if (!value) return "ยังไม่ได้กำหนด";
-    // Parse YYYY-MM-DD as a local calendar date to avoid timezone shifts.
-    const parts = String(value).split("-").map(Number);
-    if (parts.length !== 3 || parts.some(Number.isNaN)) return value;
+    if (!value) return "--";
+    const parts = value.split("-").map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return "--";
     const date = new Date(parts[0], parts[1] - 1, parts[2]);
     return date.toLocaleDateString("en-GB", {
-      day: "2-digit", month: "short", year: "numeric"
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      timeZone: "Asia/Bangkok"
     }).toUpperCase();
   }
 
   async function loadQueueData() {
     const bookingDate = document.getElementById("booking-date");
     const deliveryDate = document.getElementById("delivery-date");
-    const statusLabel = document.getElementById("queue-status");
-    const messageLabel = document.getElementById("queue-message");
 
     try {
-      const response = await fetch(QUEUE_API_URL, { method: "GET", cache: "no-store" });
-      if (!response.ok) throw new Error(`Queue API error: ${response.status}`);
+      const response = await fetch(
+        "https://creamsoda-admin.littledesign.workers.dev/api/queue",
+        { method: "GET", cache: "no-store" }
+      );
+      if (!response.ok) throw new Error("Queue API unavailable");
+
       const data = await response.json();
+      if (data.error) throw new Error(data.error);
 
       if (bookingDate) bookingDate.textContent = formatQueueDate(data.booking_date);
       if (deliveryDate) deliveryDate.textContent = formatQueueDate(data.delivery_date);
-      if (statusLabel) {
-        const isOpen = data.status === "open";
-        statusLabel.textContent = isOpen ? "OPEN FOR COMMISSION" : "CLOSED FOR COMMISSION";
-        statusLabel.classList.toggle("is-closed", !isOpen);
+
+      if (queueStatus) {
+        queueStatus.textContent = data.status === "closed"
+          ? "CLOSED FOR COMMISSION"
+          : "OPEN FOR COMMISSION";
+        queueStatus.classList.toggle("is-closed", data.status === "closed");
       }
-      if (messageLabel && data.message) messageLabel.textContent = data.message;
+
+      if (queueNotice && typeof data.message === "string") {
+        queueNotice.textContent = data.message;
+      }
     } catch (error) {
-      console.error("ไม่สามารถโหลดข้อมูลคิวจากระบบหลังบ้านได้:", error);
-      if (bookingDate) bookingDate.textContent = "โหลดข้อมูลไม่สำเร็จ";
-      if (deliveryDate) deliveryDate.textContent = "โหลดข้อมูลไม่สำเร็จ";
-      if (messageLabel) messageLabel.textContent = "ขออภัยค่ะ ขณะนี้ไม่สามารถโหลดสถานะคิวได้ กรุณาลองใหม่อีกครั้งนะคะ";
+      console.error("โหลดข้อมูลคิวไม่สำเร็จ:", error);
+      if (bookingDate) bookingDate.textContent = "--";
+      if (deliveryDate) deliveryDate.textContent = "--";
     }
   }
 
@@ -939,6 +950,7 @@ function renderStyle() {
   }
 
   if (queueModal && queueOpen) {
+    loadQueueData();
     queueOpen.addEventListener("click", () => {
       loadQueueData();
       queueModal.classList.add("is-open");
