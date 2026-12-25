@@ -3402,3 +3402,35 @@ h4 {
   .queue-trigger svg { width: 17px; height: 17px; }
   .queue-popup { padding: 26px 20px; }
 }
+
+/* Mobile header: separate queue status and hamburger menu */
+@media (max-width: 720px) {
+  .site-header .header-actions {
+    left: 0;
+    right: 0;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+    pointer-events: none;
+  }
+
+  .site-header .header-actions > .queue-trigger,
+  .site-header .header-actions > .nav-toggle {
+    pointer-events: auto;
+  }
+
+  .site-header .header-actions > .queue-trigger {
+    position: static;
+    transform: none;
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .site-header .header-actions > .queue-trigger:hover {
+    transform: none;
+  }
+
+  .site-header .header-actions > .nav-toggle {
+    flex: 0 0 42px;
+  }
+}
