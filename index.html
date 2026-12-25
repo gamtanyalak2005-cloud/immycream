@@ -673,7 +673,7 @@
       </div>
       <p class="eyebrow">COMMISSION QUEUE</p>
       <h2 id="queuePopupTitle">สถานะคิวจองงาน</h2>
-      <span class="queue-popup-status">OPEN FOR COMMISSION</span>
+      <span class="queue-popup-status" id="queue-status" aria-live="polite">กำลังโหลดสถานะ...</span>
       <div class="queue-popup-dates">
         <div>
           <p>BOOK TODAY ♡</p>
@@ -683,12 +683,12 @@
         <div>
           <p>ESTIMATED DELIVERY</p>
           <strong id="delivery-date">--</strong>
-          <small>ประมาณ 7 DAYS AFTER BOOKING</small>
+          <small>วันที่คาดว่าจะส่งงาน</small>
         </div>
       </div>
       <div class="queue-popup-notice">
         <strong>♡ A LITTLE NOTICE</strong>
-        <p>ช่วงนี้คิวค่อนข้างเยอะน้าา อาจใช้เวลาทำงานตามระยะเวลาที่แจ้งไว้ รบกวนเผื่อเวลาก่อนนำงานไปใช้งานด้วยนะคะ ขอบคุณที่รอและสนับสนุนกันเสมอเลย!</p>
+        <p id="queue-message" aria-live="polite">กำลังโหลดข้อความแจ้งลูกค้า...</p>
       </div>
     </section>
   </div>

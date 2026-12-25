@@ -891,22 +891,57 @@ function renderStyle() {
   const queueOpen = document.getElementById("queueNoticeOpen");
   const queueClose = document.getElementById("queueNoticeClose");
 
-  function updateQueueDate() {
-    const today = new Date();
-    const delivery = new Date(today);
-    delivery.setDate(delivery.getDate() + 7);
+  const QUEUE_API_URL = "https://creamsoda-admin.littledesign.workers.dev/api/queue";
 
-    const formatQueueDate = (date) => date.toLocaleDateString("en-GB", {
-      day: "2-digit",
-      month: "short",
-      year: "numeric",
-      timeZone: "Asia/Bangkok"
-    }).toUpperCase();
-
+  async function updateQueueDate() {
     const bookingDate = document.getElementById("booking-date");
     const deliveryDate = document.getElementById("delivery-date");
-    if (bookingDate) bookingDate.textContent = formatQueueDate(today);
-    if (deliveryDate) deliveryDate.textContent = formatQueueDate(delivery);
+    const queueStatus = document.getElementById("queue-status");
+    const queueMessage = document.getElementById("queue-message");
+
+    const formatQueueDate = (value) => {
+      if (!value) return "--";
+      const date = new Date(`${value}T00:00:00+07:00`);
+      if (Number.isNaN(date.getTime())) return value;
+      return date.toLocaleDateString("en-GB", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        timeZone: "Asia/Bangkok"
+      }).toUpperCase();
+    };
+
+    try {
+      const response = await fetch(QUEUE_API_URL, { cache: "no-store" });
+      if (!response.ok) throw new Error("Queue API unavailable");
+
+      const data = await response.json();
+      if (data.error) throw new Error(data.error);
+
+      if (bookingDate) bookingDate.textContent = formatQueueDate(data.booking_date);
+      if (deliveryDate) deliveryDate.textContent = formatQueueDate(data.delivery_date);
+
+      if (queueStatus) {
+        const isOpen = data.status === "open";
+        queueStatus.textContent = isOpen ? "OPEN FOR COMMISSION" : "CLOSED FOR COMMISSION";
+        queueStatus.classList.toggle("is-closed", !isOpen);
+      }
+
+      if (queueMessage) {
+        queueMessage.textContent = data.message || "สามารถสอบถามรายละเอียดเพิ่มเติมได้ทาง DM นะคะ ♡";
+      }
+    } catch (error) {
+      if (bookingDate) bookingDate.textContent = "--";
+      if (deliveryDate) deliveryDate.textContent = "--";
+      if (queueStatus) {
+        queueStatus.textContent = "QUEUE STATUS UNAVAILABLE";
+        queueStatus.classList.remove("is-closed");
+      }
+      if (queueMessage) {
+        queueMessage.textContent = "ขออภัยค่ะ ขณะนี้ไม่สามารถโหลดข้อมูลคิวได้ กรุณาลองใหม่อีกครั้งนะคะ";
+      }
+      console.error("Unable to load commission queue:", error);
+    }
   }
 
   function closeQueuePopup() {
@@ -922,6 +957,7 @@ function renderStyle() {
       queueModal.classList.add("is-open");
       queueModal.setAttribute("aria-hidden", "false");
       document.body.classList.add("modal-open");
+      updateQueueDate();
     });
     queueClose?.addEventListener("click", closeQueuePopup);
     queueModal.addEventListener("click", (event) => {
