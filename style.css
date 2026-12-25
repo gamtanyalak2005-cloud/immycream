@@ -3203,9 +3203,10 @@ h4 {
   width: 42px;
   height: 42px;
   padding: 9px;
-  border: 1px solid var(--blue);
+  border: 1px solid var(--pink);
   border-radius: var(--radius-sm);
   background: var(--white);
+  color: var(--pink);
   font-size: 11px;
   font-weight: 800;
   white-space: nowrap;
@@ -3224,7 +3225,13 @@ h4 {
   background: var(--pink);
   transform: translateY(-1px);
 }
-.queue-trigger svg,
+/* เพิ่มขนาดและเปลี่ยนสีไอคอนปฏิทิน */
+.queue-trigger svg {
+  width: 23px;
+  height: 23px;
+  stroke: var(--pink);
+  stroke-width: 2;
+}
 .queue-popup-icon svg {
   width: 19px;
   height: 19px;
