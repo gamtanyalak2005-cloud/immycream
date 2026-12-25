@@ -3448,3 +3448,62 @@ h4 {
     flex: 0 0 42px;
   }
 }
+/* ปุ่มสถานะคิว */
+.queue-trigger {
+  display: flex;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 1px solid #f2a6c8;
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  color: #e58ab5;
+  align-items: center;
+  justify-content: center;
+  order: 1;
+}
+
+/* ไอคอนปฏิทิน */
+.queue-trigger svg {
+  display: block;
+  width: 27px !important;
+  height: 27px !important;
+  min-width: 27px;
+  min-height: 27px;
+  fill: none !important;
+  stroke: #e58ab5 !important;
+  stroke-width: 2 !important;
+}
+
+/* บังคับสีเส้นด้านในไอคอน */
+.queue-trigger svg path,
+.queue-trigger svg rect,
+.queue-trigger svg line,
+.queue-trigger svg circle {
+  fill: none !important;
+  stroke: #e58ab5 !important;
+}
+
+/* จัดตำแหน่งปุ่มบนมือถือ */
+@media (max-width: 720px) {
+  .queue-trigger {
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    left: 0;
+    order: 1;
+  }
+
+  .queue-trigger svg {
+    width: 27px !important;
+    height: 27px !important;
+  }
+
+  .queue-trigger span {
+    display: none;
+  }
+
+  .nav-toggle {
+    order: 2;
+  }
+}
