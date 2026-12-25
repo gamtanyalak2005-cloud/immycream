@@ -248,6 +248,30 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     ],
 
+    // -----------------------------------------
+    // Eco bag
+    // -----------------------------------------
+    "Eco Bag": [
+      {
+        name: "???",
+        tags: "",
+        description: "???",
+        image: ""
+      },
+      {
+        name: "???",
+        tags: "",
+        description: "???",
+        image: ""
+      },
+      {
+        name: "???",
+        tags: "",
+        description: "???",
+        image: ""
+      }
+    ],
+
 
     // -----------------------------------------
     // UCHIWA
