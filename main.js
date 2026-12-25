@@ -73,21 +73,21 @@ document.addEventListener("DOMContentLoaded", () => {
         image: "images/photocard_sy1.jpg"
       },
       {
-        name: "Elegant",
-        tags: "ELEGANT · CLEAN · LUXURY",
-        description: "เน้นความเรียบหรู ใช้พื้นที่ว่าง ตัวอักษรสวย และองค์ประกอบที่ไม่แย่งความเด่นจากภาพหลัก",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       },
       {
-        name: "Y2K Pop",
-        tags: "Y2K · COLORFUL · FUN",
-        description: "ใช้สีสด ตัวอักษรสนุก และกราฟิกแบบยุค 2000 ให้ความรู้สึกซนและโดดเด่น",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       },
       {
-        name: "Soft Romantic",
-        tags: "SOFT · ROMANTIC · SWEET",
-        description: "โทนชมพูอ่อนและสีละมุน เพิ่มหัวใจ ดอกไม้ และรายละเอียดเล็ก ๆ ให้ฟีลโรแมนติก",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       }
     ],
@@ -154,21 +154,21 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Sticker A6": [
       {
-        name: "Kawaii",
-        tags: "KAWAII · SWEET · CUTE",
-        description: "สไตล์น่ารัก สีพาสเทลและของตกแต่งเล็ก ๆ เหมาะกับสติกเกอร์สำหรับสะสม",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       },
       {
-        name: "Yumekawaii",
-        tags: "YUME · PASTEL · DREAMY",
-        description: "โทนชมพู ฟ้า ม่วง และขาว เพิ่มดาว หัวใจ และองค์ประกอบแฟนตาซี",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       },
       {
-        name: "Character Pop",
-        tags: "CHARACTER · POP · FUN",
-        description: "เน้นตัวละครหรือภาพหลักให้เด่น พร้อมกราฟิกและตัวอักษรที่ช่วยเพิ่มความสนุก",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       }
     ],
@@ -179,21 +179,21 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Sticker Die-cut": [
       {
-        name: "Cute Character",
-        tags: "CUTE · CHARACTER · FUN",
-        description: "เน้นตัวละครและองค์ประกอบน่ารัก เหมาะกับสติกเกอร์ไดคัทสำหรับสะสม",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       },
       {
-        name: "Pastel Deco",
-        tags: "PASTEL · DECOR · SWEET",
-        description: "ใช้โทนพาสเทลและของตกแต่งเล็ก ๆ ให้สติกเกอร์ดูหวานและเข้าถึงง่าย",
+        name: "???",
+        tags: ",
+        description: "???",
         image: ""
       },
       {
-        name: "Bold Pop",
-        tags: "BOLD · POP · GRAPHIC",
-        description: "ใช้เส้นและสีที่ชัดเจน ทำให้ตัวสติกเกอร์มองเห็นง่ายและมีความโดดเด่น",
+        name: "???",
+        tags: "",
+        description: "???",
         image: ""
       }
     ],
@@ -229,22 +229,22 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Paper Bag": [
       {
-        name: "Cute Brand",
-        tags: "CUTE · BRAND · PASTEL",
-        description: "เน้นภาพลักษณ์ของแบรนด์ ใช้สีและองค์ประกอบที่จดจำง่าย พร้อมความน่ารัก",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Minimal Brand",
-        tags: "MINIMAL · CLEAN · BRAND",
-        description: "เรียบง่าย ใช้พื้นที่ว่างและองค์ประกอบน้อย เพื่อให้ดูสะอาดและเป็นแบรนด์",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Decorative",
-        tags: "DECOR · PATTERN · CUTE",
-        description: "เพิ่มลวดลายและของตกแต่งให้ถุงมีรายละเอียดและดูสนุกมากขึ้น",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       }
     ],
 
@@ -254,22 +254,22 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Uchiwa": [
       {
-        name: "Kawaii Idol",
-        tags: "KAWAII · IDOL · PINK",
-        description: "ตัวอักษรใหญ่ อ่านง่ายจากระยะไกล พร้อมของตกแต่งน่ารัก เหมาะกับงานเชียร์ศิลปิน",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Sparkle Pop",
-        tags: "SPARKLE · POP · COLORFUL",
-        description: "ใช้ประกาย ดาว และสีสดเพื่อให้โดดเด่นเวลาถือในคอนเสิร์ต",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Romantic",
-        tags: "ROMANTIC · SOFT · SWEET",
-        description: "โทนหวานและโรแมนติก เน้นหัวใจ ดอกไม้ และองค์ประกอบที่ดูละมุน",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       }
     ],
 
@@ -278,16 +278,16 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Card Holder": [
       {
-        name: "Otome game style card",
-        tags: "คู่ชิป · Japanese · Game",
-        description: "การ์ดเกมจีบหนุ่มที่สามารถดีไซน์ได้ทั้งแบบ คู่ชิป หรือ เรา × ศิลปิน ♡ มีสถานการณ์น่ารัก ๆ ให้เลือกตอบ พร้อมแสดงสถานะความรักของศิลปิน เหมือนได้เล่นเกมจีบหนุ่มผ่านการ์ดจริง ๆ  เค้าแนะนำให้ทำเป็น คู่ชิป แล้วออกแบบให้ทั้งสองใบเชื่อมกัน จะได้ฟีลเหมือนตัวละครกำลังจีบกันเอง เก๋ปะะะ นี่ว่าเก๋",
-        image: "images/photocard_sy1.jpg"
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Elegant",
-        tags: "ELEGANT · CLEAN · LUXURY",
-        description: "เน้นความเรียบหรู ใช้พื้นที่ว่าง ตัวอักษรสวย และองค์ประกอบที่ไม่แย่งความเด่นจากภาพหลัก",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
         name: "Y2K Pop",
@@ -384,22 +384,22 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Preview": [
       {
-        name: "Clean Preview",
-        tags: "CLEAN · SIMPLE · CLEAR",
-        description: "จัดวางผลงานให้ดูง่าย เน้นรายละเอียดของชิ้นงานและข้อมูลสำคัญ",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Cute Preview",
-        tags: "CUTE · PASTEL · SWEET",
-        description: "เพิ่มองค์ประกอบน่ารักและสีพาสเทลเพื่อให้ Preview ดูมีคาแรกเตอร์",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       },
       {
-        name: "Editorial Preview",
-        tags: "EDITORIAL · MODERN · BOLD",
-        description: "จัดวางแบบ Editorial ให้ตัวอย่างงานดูโดดเด่นและเป็นมืออาชีพ",
-        image: ""
+        name: "???",
+        tags: "",
+        description: "???",
+        image: "
       }
     ],
 
