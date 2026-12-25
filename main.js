@@ -885,6 +885,54 @@ function renderStyle() {
 
 
   // =========================================
+  // COMMISSION QUEUE POPUP
+  // =========================================
+  const queueModal = document.getElementById("queueNoticeModal");
+  const queueOpen = document.getElementById("queueNoticeOpen");
+  const queueClose = document.getElementById("queueNoticeClose");
+
+  function updateQueueDate() {
+    const today = new Date();
+    const delivery = new Date(today);
+    delivery.setDate(delivery.getDate() + 7);
+
+    const formatQueueDate = (date) => date.toLocaleDateString("en-GB", {
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      timeZone: "Asia/Bangkok"
+    }).toUpperCase();
+
+    const bookingDate = document.getElementById("booking-date");
+    const deliveryDate = document.getElementById("delivery-date");
+    if (bookingDate) bookingDate.textContent = formatQueueDate(today);
+    if (deliveryDate) deliveryDate.textContent = formatQueueDate(delivery);
+  }
+
+  function closeQueuePopup() {
+    if (!queueModal) return;
+    queueModal.classList.remove("is-open");
+    queueModal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("modal-open");
+  }
+
+  if (queueModal && queueOpen) {
+    updateQueueDate();
+    queueOpen.addEventListener("click", () => {
+      queueModal.classList.add("is-open");
+      queueModal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+    });
+    queueClose?.addEventListener("click", closeQueuePopup);
+    queueModal.addEventListener("click", (event) => {
+      if (event.target === queueModal) closeQueuePopup();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeQueuePopup();
+    });
+  }
+
+  // =========================================
   // OPTIONAL IMAGE SLOTS
   // =========================================
 

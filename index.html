@@ -31,6 +31,13 @@
       </nav>
 
       <div class="header-actions">
+        <button class="queue-trigger" id="queueNoticeOpen" type="button" aria-label="ดูสถานะคิวจองงาน">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="5" width="17" height="16" rx="2.5"></rect>
+            <path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h2M14 13h2M8 17h2"></path>
+          </svg>
+          <span>จองคิว</span>
+        </button>
         <button class="nav-toggle" id="navToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -433,7 +440,7 @@
 
           <div class="contact-list">
             <a href="#" class="contact-item"><span>INSTAGRAM</span><strong>@yourusername</strong></a>
-            <a href="#" class="contact-item"><span>TWITTER / X</span><strong>@yourusername</strong></a>
+            <a href="https://x.com/immycreamsoda" class="contact-item" target="_blank" rel="noopener noreferrer"><span>TWITTER / X ↗</span><strong>@immycreamsoda</strong></a>
             <a href="#" class="contact-item"><span>EMAIL</span><strong>your@email.com</strong></a>
           </div>
 
@@ -654,6 +661,38 @@
     </section>
   </div>
 
+  <!-- Popup แจ้งสถานะคิว -->
+  <div class="queue-popup-backdrop" id="queueNoticeModal" aria-hidden="true">
+    <section class="queue-popup" role="dialog" aria-modal="true" aria-labelledby="queuePopupTitle">
+      <button class="queue-popup-close" id="queueNoticeClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
+      <div class="queue-popup-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="3.5" y="5" width="17" height="16" rx="2.5"></rect>
+          <path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h2M14 13h2M8 17h2"></path>
+        </svg>
+      </div>
+      <p class="eyebrow">COMMISSION QUEUE</p>
+      <h2 id="queuePopupTitle">สถานะคิวจองงาน</h2>
+      <span class="queue-popup-status">OPEN FOR COMMISSION</span>
+      <div class="queue-popup-dates">
+        <div>
+          <p>BOOK TODAY ♡</p>
+          <strong id="booking-date">--</strong>
+        </div>
+        <hr>
+        <div>
+          <p>ESTIMATED DELIVERY</p>
+          <strong id="delivery-date">--</strong>
+          <small>ประมาณ 7 DAYS AFTER BOOKING</small>
+        </div>
+      </div>
+      <div class="queue-popup-notice">
+        <strong>♡ A LITTLE NOTICE</strong>
+        <p>ช่วงนี้คิวค่อนข้างเยอะน้าา อาจใช้เวลาทำงานตามระยะเวลาที่แจ้งไว้ รบกวนเผื่อเวลาก่อนนำงานไปใช้งานด้วยนะคะ ขอบคุณที่รอและสนับสนุนกันเสมอเลย!</p>
+      </div>
+    </section>
+  </div>
+
   <!-- ส่วน Popup ข้อตกลง -->
   <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
     <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
@@ -661,6 +700,10 @@
       <p class="eyebrow">BEFORE BOOKING</p>
       <h2 id="bookingTitle">สัญญาใจ</h2>
       <p class="modal-intro">สัญญาใจ ก่อนจองคิวงานออกแบบน้า อ่านก่อนนะคั้บบบ</p>
+      <a class="before-booking-contact" href="https://x.com/immycreamsoda" target="_blank" rel="noopener noreferrer">
+        <span class="before-booking-contact-icon" aria-hidden="true">↗</span>
+        <span><strong>ติดต่อร้าน / สอบถามคิว</strong><small>Twitter / X · @immycreamsoda</small></span>
+      </a>
 
       <div class="agreement-box" id="agreementBox">
         <!-- รายละเอียดข้อตกลงถูกสร้างจากตัวแปรใน main.js เพื่อให้แก้ไขง่าย -->
