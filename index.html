@@ -669,36 +669,65 @@
   </div>
 
   <!-- Popup แจ้งสถานะคิว -->
-  <div class="queue-popup-backdrop" id="queueNoticeModal" aria-hidden="true">
-    <section class="queue-popup" role="dialog" aria-modal="true" aria-labelledby="queuePopupTitle">
-      <button class="queue-popup-close" id="queueNoticeClose" type="button" aria-label="ปิดหน้าต่าง">×</button>
-      <div class="queue-popup-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <rect x="3.5" y="5" width="17" height="16" rx="2.5"></rect>
-          <path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h2M14 13h2M8 17h2"></path>
-        </svg>
-      </div>
-      <p class="eyebrow">COMMISSION QUEUE</p>
-      <h2 id="queuePopupTitle">สถานะ</h2>
-      <span class="queue-popup-status" id="queue-status">OPEN FOR COMMISSION</span>
-      <div class="queue-popup-dates">
-        <div>
-          <p>BOOK TODAY ♡</p>
-          <strong id="booking-date">--</strong>
-        </div>
-        <hr>
-        <div>
-          <p>EST.DEADLINE</p>
-          <strong id="delivery-date">--</strong>
-          <small>รอ ประมาณ 7 DAYS AFTER BOOKING</small>
-        </div>
-      </div>
-      <div class="queue-popup-notice">
-        <strong>♡ A NOTICE</strong>
-        <p id="queue-message">ช่วงนี้คิวค่อนข้างเยอะน้าา อาจใช้เวลาทำงานตามระยะเวลาที่แจ้งไว้ รบกวนเผื่อเวลาก่อนนำงานไปใช้งานด้วยนะคะ ขอบคุณที่รอและสนับสนุนกันเสมอเลย!</p>
-      </div>
-    </section>
+  
+<div class="queue-popup">
+
+  <button class="queue-popup-close" id="queueNoticeClose" type="button">×</button>
+
+  <div class="queue-popup-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="3"/>
+      <path d="M16 3v4M8 3v4M3 10h18"/>
+      <path d="m9 15 2 2 4-4"/>
+    </svg>
   </div>
+
+  <p class="eyebrow">CREAM S♡DA · LIVE UPDATE</p>
+  <h2>YOUR LITTLE QUEUE ♡</h2>
+
+  <div class="queue-status-wrap">
+    <span class="queue-status-dot"></span>
+    <span class="queue-popup-status">CHECKING QUEUE...</span>
+  </div>
+
+  <div class="queue-popup-dates">
+
+    <div class="queue-timeline-item">
+      <span class="queue-timeline-icon">♡</span>
+      <div>
+        <p>BOOKING DATE</p>
+        <strong id="booking-date">--</strong>
+        <small>Your booking day</small>
+      </div>
+    </div>
+
+    <div class="queue-timeline-line"></div>
+
+    <div class="queue-timeline-item">
+      <span class="queue-timeline-icon">✦</span>
+      <div>
+        <p>ESTIMATED DELIVERY</p>
+        <strong id="delivery-date">--</strong>
+        <small>Estimated 7 days after booking</small>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="queue-popup-error" aria-live="polite"></p>
+
+  <div class="queue-popup-notice">
+    <strong>♡ A LITTLE NOTE</strong>
+    <p>ช่วงนี้คิวค่อนข้างเยอะน้าา อาจใช้เวลาทำงานตามระยะเวลาที่แจ้งไว้ รบกวนเผื่อเวลาก่อนนำงานไปใช้งานด้วยนะคะ ขอบคุณที่รอและสนับสนุนกันเสมอเลย!</p>
+  </div>
+
+  <button type="button" class="queue-refresh-btn" id="queueRefresh">
+    ↻ CHECK AGAIN ♡
+  </button>
+
+</div>
+
 
   <!-- ส่วน Popup ข้อตกลง -->
   <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
