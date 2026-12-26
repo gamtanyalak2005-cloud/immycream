@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Oshi style card (การ์ดเกมเลี้ยงศิลปิน)",
         tags: "Idol Collection · Game · Photocard",
         description: "การ์ดเลี้ยงศิลปิน ฟิลเหมือนเล่นทามาก็อตเลยย ในการ์ดจะมี การจำลองความสัมพันธ์ ค่าสถานะ เกจความรัก ระดับความสนิท และข้อความน่ารัก ๆ ให้ความรู้สึกเหมือนกำลังดูแลศิลปินตัวน้อย ๆ ของวกเรา ",
-        image: "images/photocard_sy3.jpg"
+        image: "images/photocard_sy4.jpg"
       },
       {
         name: "Pokémon Card",
@@ -156,20 +156,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     // -----------------------------------------
-    // STICKER A6
+    // Sticker Sheet
     // -----------------------------------------
-    "Sticker A6": [
+    "Sticker Sheet": [
       {
-        name: "???",
-        tags: "",
-        description: "???",
-        image: ""
+        name: "Purikura",
+        tags: "STICKER · CUSTOM DESIGN · Purikura,",
+        description: "เน้นรูปภาพ 4 เหลี่ยมหลาย ๆ ชิ้นในแผ่น ตกแต่งภาพสไตล์ Purikura หรือสติกเกอร์โฟโต้บูธญี่ปุ่น สามารถปรับแต่งโทนสี ธีม และองค์ประกอบต่าง ๆ ให้เข้ากับรูปภาพหรือศิลปินที่ชื่นชอบได้เต็มมที่เลย",
+        image: "images/StickerSheet_sy1"
       },
       {
-        name: "???",
-        tags: "",
-        description: "???",
-        image: ""
+        name: "Dicut 50%",
+        tags: ""STICKER · CUSTOM DESIGN · Dicut 50%",
+        description: "ออกแบบได้หลากหลายรูปแบบและหลายทรงคั้บบบ เช่น ตัวอักษร โลโก้ รูป ข้อความ สามารถปรับธีม สีสัน และองค์ประกอบให้เข้ากับศิลปินหรือคอนเซปต์ที่ต้องการได้",
+        image: "images/StickerSheet_sy2"
       },
       {
         name: "???",
@@ -185,9 +185,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Sticker Die-cut": [
       {
-        name: "???",
-        tags: "",
-        description: "???",
+        name: "Cream soda style",
+        tags: "Pink · Blue · yellow",
+        description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
         image: ""
       },
       {
@@ -235,9 +235,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Paper Bag": [
       {
-        name: "???",
-        tags: "",
-        description: "???",
+       name: "Cream soda style",
+        tags: "Pink · Blue · yellow",
+        description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
         image: ""
       },
       {
@@ -259,15 +259,15 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Eco Bag": [
       {
-        name: "???",
-        tags: "",
-        description: "???",
+        name: "Cream soda style",
+        tags: "Pink · Blue · yellow",
+        description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
         image: ""
       },
       {
-        name: "???",
-        tags: "",
-        description: "???",
+        name: "Pastel Fabric",
+        tags: "Fabric · PATTERN",
+        description: "ได้แรงบันดาลใจจากลวดลายผ้าและงานเย็บปะติดปะต่อ ผสมผสานลายตาราง ลายทาง สีพื้น และลวดลายน่ารัก ๆ เข้าด้วยกันนนน เหมาะสำหรับงานออกแบบถุงผ้า ถุงกระดาษ Giveaway อันอื่นก้ทำได้น้าเผื่อใครชอบน้องประมาณนี้บอกเค้าได้เลยย ♡",
         image: ""
       },
       {
@@ -284,19 +284,19 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Uchiwa": [
       {
-        name: "???",
-        tags: "",
+        name: "Cream soda style",
+        tags: "Pink · Blue · yellow",
+        description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
+        image: ""
+      },
+      {
+        name: "Flower Garden",
+        tags: "Green · sweet · Rose",
         description: "???",
         image: ""
       },
       {
-        name: "???",
-        tags: "",
-        description: "???",
-        image: ""
-      },
-      {
-        name: "???",
+        name: "CUSTOM THEME",
         tags: "",
         description: "???",
         image: ""
