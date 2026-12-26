@@ -82,7 +82,7 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Pokémon Card",
         tags: "Idol Collection · Game",
         description: "แรงบันดาลใจจากการ์ดสะสมโปเกมอน มีองค์ประกอบของการ์ดเกม เช่น HP, Level, Ability, Skill และ Status ต่าง ๆ สามารถปรับแต่งชื่อ ค่าสถานะ และรายละเอียดให้เข้ากับศิลปินหรือคาแรกเตอร์ได้ตามใจเลยยยย",
-        image: "images/photocard_sy4.jpg"
+        image: "images/photocard_sy2.jpg"
       },
       {
         name: "Princess fantasy",
