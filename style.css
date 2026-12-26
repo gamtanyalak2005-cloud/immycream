@@ -3510,3 +3510,226 @@ h4 {
 .custom-notes {
   margin-bottom: 82px;
 }
+
+/* =================================
+   YOUR LITTLE QUEUE — CREAM SODA
+================================= */
+
+.queue-popup {
+  width: min(100%, 460px);
+  padding: 32px;
+  border-radius: 28px;
+  background: #fff;
+  border: 1px solid #f3dce7;
+  box-shadow: 0 20px 65px rgba(150, 120, 145, .15);
+  text-align: center;
+}
+
+.queue-popup-icon {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 14px;
+  border-radius: 18px;
+  background: #fff1f7;
+  color: #c77f9a;
+  display: grid;
+  place-items: center;
+}
+
+.queue-popup .eyebrow {
+  font-size: 9px;
+  letter-spacing: .18em;
+  color: #91a9ba;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.queue-popup h2 {
+  color: #c77f9a;
+  font-size: clamp(23px, 5vw, 29px);
+  margin: 0 0 15px;
+  letter-spacing: -.04em;
+}
+
+/* STATUS */
+
+.queue-status-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border-radius: 30px;
+  background: #eaf7ee;
+}
+
+.queue-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #75b78c;
+  animation: queuePulse 1.5s infinite;
+}
+
+.queue-popup-status {
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .07em;
+  color: #548c65;
+}
+
+.queue-popup-status.is-closed {
+  color: #c77f9a;
+}
+
+.queue-status-wrap:has(.is-closed) {
+  background: #fff0f5;
+}
+
+.queue-status-wrap:has(.is-closed) .queue-status-dot {
+  background: #d887ad;
+}
+
+/* TIMELINE */
+
+.queue-popup-dates {
+  margin-top: 22px;
+  padding: 22px;
+  border-radius: 19px;
+  background: #fff7fa;
+  text-align: left;
+}
+
+.queue-timeline-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.queue-timeline-icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 13px;
+  background: #fff;
+  color: #d887ad;
+  display: grid;
+  place-items: center;
+  border: 1px solid #f4dce7;
+}
+
+.queue-timeline-item p {
+  margin: 0 0 4px;
+  color: #a17d8b;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .1em;
+}
+
+.queue-timeline-item strong {
+  display: block;
+  color: #c77f9a;
+  font-size: clamp(20px, 5vw, 25px);
+}
+
+.queue-timeline-item small {
+  color: #a99aa0;
+  font-size: 9px;
+}
+
+.queue-timeline-line {
+  height: 28px;
+  margin: 3px 0 3px 17px;
+  border-left: 1px dashed #e4b6ca;
+}
+
+/* NOTICE */
+
+.queue-popup-notice {
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px solid #f0d5e0;
+  border-radius: 15px;
+  background: #fffafb;
+  text-align: left;
+}
+
+.queue-popup-notice strong {
+  color: #c77f9a;
+  font-size: 12px;
+}
+
+.queue-popup-notice p {
+  margin: 7px 0 0;
+  color: #8d8290;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* REFRESH BUTTON */
+
+.queue-refresh-btn {
+  margin-top: 17px;
+  padding: 11px 22px;
+  border: 1px solid #efcbdc;
+  border-radius: 30px;
+  background: #fff4f8;
+  color: #c77f9a;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.queue-refresh-btn:hover {
+  background: #fce5ef;
+  transform: translateY(-2px);
+}
+
+.queue-refresh-btn:disabled {
+  opacity: .55;
+  cursor: wait;
+  transform: none;
+}
+
+/* LOADING */
+
+.queue-popup.is-loading .queue-popup-icon {
+  animation: queueFloat 1s ease-in-out infinite;
+}
+
+.queue-popup.is-loading .queue-refresh-btn {
+  pointer-events: none;
+  opacity: .6;
+}
+
+.queue-popup-error {
+  display: none;
+  margin: 12px 0 0;
+  color: #c77f9a;
+  font-size: 11px;
+}
+
+.queue-popup-error.show {
+  display: block;
+}
+
+@keyframes queuePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .35; transform: scale(.7); }
+}
+
+@keyframes queueFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@media(max-width: 480px) {
+  .queue-popup {
+    padding: 25px 19px;
+  }
+
+  .queue-popup-dates {
+    padding: 17px;
+  }
+}
