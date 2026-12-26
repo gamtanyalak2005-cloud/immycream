@@ -916,87 +916,168 @@ function renderStyle() {
   });
 
 
-  // =========================================
-  // COMMISSION QUEUE POPUP
-  // =========================================
-  const queueModal = document.getElementById("queueNoticeModal");
-  const queueOpen = document.getElementById("queueNoticeOpen");
-  const queueClose = document.getElementById("queueNoticeClose");
+  
+/* =========================================
+   YOUR LITTLE QUEUE — COMMISSION SYSTEM
+========================================= */
 
-  const queueStatus = queueModal?.querySelector(".queue-popup-status");
-  const queueNotice = queueModal?.querySelector(".queue-popup-notice p");
+const queueModal = document.getElementById("queueNoticeModal");
+const queueOpen = document.getElementById("queueNoticeOpen");
+const queueClose = document.getElementById("queueNoticeClose");
+const queueRefresh = document.getElementById("queueRefresh");
 
-  // แปลงวันที่จากฐานข้อมูลให้อ่านง่าย โดยไม่เลื่อนวันตาม timezone
-  function formatQueueDate(value) {
-    if (!value) return "--";
-    const parts = value.split("-").map(Number);
-    if (parts.length !== 3 || parts.some(Number.isNaN)) return "--";
-    const date = new Date(parts[0], parts[1] - 1, parts[2]);
-    return date.toLocaleDateString("en-GB", {
-      day: "2-digit",
-      month: "short",
-      year: "numeric",
-      timeZone: "Asia/Bangkok"
-    }).toUpperCase();
+const queuePopup = queueModal?.querySelector(".queue-popup");
+const queueStatus = queueModal?.querySelector(".queue-popup-status");
+const queueNotice = queueModal?.querySelector(".queue-popup-notice p");
+const queueError = queueModal?.querySelector(".queue-popup-error");
+
+const bookingDate = document.getElementById("booking-date");
+const deliveryDate = document.getElementById("delivery-date");
+
+function formatQueueDate(value) {
+  if (!value) return "--";
+
+  const parts = value.split("-").map(Number);
+
+  if (parts.length !== 3 || parts.some(Number.isNaN)) {
+    return "--";
   }
 
-  async function loadQueueData() {
-    const bookingDate = document.getElementById("booking-date");
-    const deliveryDate = document.getElementById("delivery-date");
+  const date = new Date(parts[0], parts[1] - 1, parts[2]);
 
-    try {
-      const response = await fetch(
-        "https://creamsoda-admin.littledesign.workers.dev/api/queue",
-        { method: "GET", cache: "no-store" }
-      );
-      if (!response.ok) throw new Error("Queue API unavailable");
+  return date.toLocaleDateString("en-GB", {
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+    timeZone: "Asia/Bangkok"
+  }).toUpperCase();
+}
 
-      const data = await response.json();
-      if (data.error) throw new Error(data.error);
+async function loadQueueData() {
+  if (!queuePopup) return;
 
-      if (bookingDate) bookingDate.textContent = formatQueueDate(data.booking_date);
-      if (deliveryDate) deliveryDate.textContent = formatQueueDate(data.delivery_date);
+  queuePopup.classList.add("is-loading");
 
-      if (queueStatus) {
-        queueStatus.textContent = data.status === "closed"
-          ? "CLOSED FOR COMMISSION"
-          : "OPEN FOR COMMISSION";
-        queueStatus.classList.toggle("is-closed", data.status === "closed");
+  if (queueRefresh) {
+    queueRefresh.disabled = true;
+    queueRefresh.textContent = "LOADING YOUR QUEUE...";
+  }
+
+  if (queueStatus) {
+    queueStatus.textContent = "CHECKING QUEUE...";
+    queueStatus.classList.remove("is-closed");
+  }
+
+  if (queueError) {
+    queueError.classList.remove("show");
+    queueError.textContent = "";
+  }
+
+  try {
+    const response = await fetch(
+      "https://creamsoda-admin.littledesign.workers.dev/api/queue",
+      {
+        method: "GET",
+        cache: "no-store"
       }
+    );
 
-      if (queueNotice && typeof data.message === "string") {
-        queueNotice.textContent = data.message;
-      }
-    } catch (error) {
-      console.error("โหลดข้อมูลคิวไม่สำเร็จ:", error);
-      if (bookingDate) bookingDate.textContent = "--";
-      if (deliveryDate) deliveryDate.textContent = "--";
+    if (!response.ok) {
+      throw new Error("Queue API unavailable");
+    }
+
+    const data = await response.json();
+
+    if (data.error) {
+      throw new Error(data.error);
+    }
+
+    if (bookingDate) {
+      bookingDate.textContent = formatQueueDate(data.booking_date);
+    }
+
+    if (deliveryDate) {
+      deliveryDate.textContent = formatQueueDate(data.delivery_date);
+    }
+
+    if (queueStatus) {
+      const isClosed = data.status === "closed";
+
+      queueStatus.textContent = isClosed
+        ? "CLOSED FOR COMMISSION"
+        : "OPEN FOR COMMISSION";
+
+      queueStatus.classList.toggle("is-closed", isClosed);
+    }
+
+    if (queueNotice && typeof data.message === "string") {
+      queueNotice.textContent = data.message;
+    }
+
+  } catch (error) {
+    console.error("โหลดข้อมูลคิวไม่สำเร็จ:", error);
+
+    if (bookingDate) bookingDate.textContent = "--";
+    if (deliveryDate) deliveryDate.textContent = "--";
+
+    if (queueStatus) {
+      queueStatus.textContent = "UNABLE TO LOAD QUEUE";
+    }
+
+    if (queueError) {
+      queueError.textContent =
+        "ขออภัยน้าา ไม่สามารถโหลดข้อมูลคิวได้ กรุณาลองอีกครั้งค่ะ ♡";
+      queueError.classList.add("show");
+    }
+
+  } finally {
+    queuePopup.classList.remove("is-loading");
+
+    if (queueRefresh) {
+      queueRefresh.disabled = false;
+      queueRefresh.textContent = "↻ CHECK AGAIN ♡";
     }
   }
+}
 
-  function closeQueuePopup() {
-    if (!queueModal) return;
-    queueModal.classList.remove("is-open");
-    queueModal.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("modal-open");
-  }
+function openQueuePopup() {
+  if (!queueModal) return;
 
-  if (queueModal && queueOpen) {
-    loadQueueData();
-    queueOpen.addEventListener("click", () => {
-      loadQueueData();
-      queueModal.classList.add("is-open");
-      queueModal.setAttribute("aria-hidden", "false");
-      document.body.classList.add("modal-open");
-    });
-    queueClose?.addEventListener("click", closeQueuePopup);
-    queueModal.addEventListener("click", (event) => {
-      if (event.target === queueModal) closeQueuePopup();
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeQueuePopup();
-    });
-  }
+  queueModal.classList.add("is-open");
+  queueModal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("modal-open");
+
+  loadQueueData();
+}
+
+function closeQueuePopup() {
+  if (!queueModal) return;
+
+  queueModal.classList.remove("is-open");
+  queueModal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("modal-open");
+}
+
+if (queueModal && queueOpen) {
+
+  queueOpen.addEventListener("click", openQueuePopup);
+
+  queueRefresh?.addEventListener("click", loadQueueData);
+
+  queueClose?.addEventListener("click", closeQueuePopup);
+
+  queueModal.addEventListener("click", (event) => {
+    if (event.target === queueModal) {
+      closeQueuePopup();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeQueuePopup();
+    }
+  });
+}
 
   // =========================================
   // OPTIONAL IMAGE SLOTS
