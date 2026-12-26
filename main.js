@@ -926,6 +926,8 @@ function renderStyle() {
   const queuePopup = queueModal?.querySelector(".queue-popup");
   const queueStatus = queueModal?.querySelector(".queue-popup-status");
   const queueNotice = queueModal?.querySelector(".queue-popup-notice p");
+  const importantUpdateCard = document.getElementById("queue-important-update-card");
+  const importantUpdateText = document.getElementById("queue-important-update");
   const queueError = queueModal?.querySelector(".queue-popup-error");
   const bookingDate = document.getElementById("booking-date");
   const deliveryDate = document.getElementById("delivery-date");
@@ -957,6 +959,13 @@ function renderStyle() {
         queueStatus.classList.toggle("is-closed", isClosed);
       }
       if (queueNotice && typeof data.message === "string") queueNotice.textContent = data.message;
+      if (importantUpdateText && importantUpdateCard) {
+        const updateText = typeof data.important_update === "string"
+          ? data.important_update.trim()
+          : "";
+        importantUpdateText.textContent = updateText;
+        importantUpdateCard.hidden = !updateText;
+      }
     } catch (error) {
       console.error("โหลดข้อมูลคิวไม่สำเร็จ:", error);
       if (bookingDate) bookingDate.textContent = "--";
