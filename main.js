@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
         tags: "Sweet · Idol Collection",
         description: "สไตล์เจ้าหญิงและเทพนิยาย เน้นความหวานละมุนและความแฟนตาซี ผสมผสานกรอบที่มีลวดลาย โบว์ ลูกไม้ ดอกไม้ หัวใจ และของตกแต่งน่ารัก ๆ เข้ากับรูปภาพศิลปิน",
         image: "images/photocard_sy3.jpg"
-      }
+      },
       {
         name: "ID Card",
         tags: "member card · Idol Collection",
