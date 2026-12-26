@@ -167,7 +167,7 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       {
         name: "Dicut 50%",
-        tags: ""STICKER · CUSTOM DESIGN · Dicut 50%",
+        tags: "STICKER · CUSTOM DESIGN · Dicut 50%",
         description: "ออกแบบได้หลากหลายรูปแบบและหลายทรงคั้บบบ เช่น ตัวอักษร โลโก้ รูป ข้อความ สามารถปรับธีม สีสัน และองค์ประกอบให้เข้ากับศิลปินหรือคอนเซปต์ที่ต้องการได้",
         image: "images/StickerSheet_sy2"
       },
