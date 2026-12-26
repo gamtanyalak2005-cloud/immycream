@@ -67,28 +67,34 @@ document.addEventListener("DOMContentLoaded", () => {
     // -----------------------------------------
     "Photocard": [
       {
-        name: "Otome game style card",
+        name: "Otome game style card (การ์ดเกมจีบหนุ่ม)",
         tags: "คู่ชิป · Japanese · Game",
         description: "การ์ดเกมจีบหนุ่มที่สามารถดีไซน์ได้ทั้งแบบ คู่ชิป หรือ เรา × ศิลปิน ♡ มีสถานการณ์น่ารัก ๆ ให้เลือกตอบ พร้อมแสดงสถานะความรักของศิลปิน เหมือนได้เล่นเกมจีบหนุ่มผ่านการ์ดจริง ๆ  เค้าแนะนำให้ทำเป็น คู่ชิป แล้วออกแบบให้ทั้งสองใบเชื่อมกัน จะได้ฟีลเหมือนตัวละครกำลังจีบกันเอง เก๋ปะะะ นี่ว่าเก๋",
         image: "images/photocard_sy1.jpg"
       },
       {
-        name: "???",
-        tags: "",
-        description: "???",
-        image: ""
+        name: "Oshi style card (การ์ดเกมเลี้ยงศิลปิน)",
+        tags: "Idol Collection · Game · Photocard",
+        description: "การ์ดเลี้ยงศิลปิน ฟิลเหมือนเล่นทามาก็อตเลยย ในการ์ดจะมี การจำลองความสัมพันธ์ ค่าสถานะ เกจความรัก ระดับความสนิท และข้อความน่ารัก ๆ ให้ความรู้สึกเหมือนกำลังดูแลศิลปินตัวน้อย ๆ ของวกเรา ",
+        image: "images/photocard_sy3.jpg"
       },
       {
-        name: "???",
-        tags: "",
-        description: "???",
-        image: ""
+        name: "Pokémon Card",
+        tags: "Idol Collection · Game",
+        description: "แรงบันดาลใจจากการ์ดสะสมโปเกมอน มีองค์ประกอบของการ์ดเกม เช่น HP, Level, Ability, Skill และ Status ต่าง ๆ สามารถปรับแต่งชื่อ ค่าสถานะ และรายละเอียดให้เข้ากับศิลปินหรือคาแรกเตอร์ได้ตามใจเลยยยย",
+        image: "images/photocard_sy4.jpg"
       },
       {
-        name: "???",
-        tags: "",
-        description: "???",
-        image: ""
+        name: "Princess fantasy",
+        tags: "Sweet · Idol Collection",
+        description: "สไตล์เจ้าหญิงและเทพนิยาย เน้นความหวานละมุนและความแฟนตาซี ผสมผสานกรอบที่มีลวดลาย โบว์ ลูกไม้ ดอกไม้ หัวใจ และของตกแต่งน่ารัก ๆ เข้ากับรูปภาพศิลปิน",
+        image: "images/photocard_sy3.jpg"
+      }
+      {
+        name: "ID Card",
+        tags: "member card · Idol Collection",
+        description: "การ์ด ID Card ดีไซน์ในรูปแบบการ์ดประจำตัว สามารถใส่รูปภาพ ชื่อ วันเกิด และรายละเอียดต่าง ๆ ได้ตามต้องการ",
+        image: "images/photocard_sy5.jpg"
       }
     ],
 
