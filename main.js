@@ -188,7 +188,7 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: ""
+        image: "images/StickerDiecut_sy1"
       },
       {
         name: "???",
@@ -238,7 +238,7 @@ document.addEventListener("DOMContentLoaded", () => {
        name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: ""
+        image: "images/PaperBag_sy1"
       },
       {
         name: "???",
@@ -262,13 +262,13 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: ""
+        image: "images/EcoBag_sy1"
       },
       {
         name: "Pastel Fabric",
         tags: "Fabric · PATTERN",
         description: "ได้แรงบันดาลใจจากลวดลายผ้าและงานเย็บปะติดปะต่อ ผสมผสานลายตาราง ลายทาง สีพื้น และลวดลายน่ารัก ๆ เข้าด้วยกันนนน เหมาะสำหรับงานออกแบบถุงผ้า ถุงกระดาษ Giveaway อันอื่นก้ทำได้น้าเผื่อใครชอบน้องประมาณนี้บอกเค้าได้เลยย ♡",
-        image: ""
+        image: "images/EcoBag_sy2"
       },
       {
         name: "???",
@@ -287,18 +287,18 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: ""
+        image: "images/Uchiwa_sy1"
       },
       {
         name: "Flower Garden",
         tags: "Green · sweet · Rose",
-        description: "???",
-        image: ""
+        description: "งานโทนหวาน ๆ ฟุ้ง ๆ ที่ได้รับแรงบันดาลใจมาจากสวนดอกไม้ จะเน้น ดอกไม้ ลายลูกไม้ ซุ้มประตู กรอบวินเทจ มาตกแต่งรอบรูป ให้ฟีลเหมือนอยู่ในสวนดอกไม้เล็ก ๆ ของตัวเอง ใครชอบหวาน ๆ เคะ ๆ อันนี้แหละ ♡",
+        image: "images/Uchiwa_sy2"
       },
       {
         name: "CUSTOM THEME",
         tags: "",
-        description: "???",
+        description: "images/Uchiwa_sy3",
         image: ""
       }
     ],
