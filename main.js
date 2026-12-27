@@ -163,13 +163,13 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Purikura",
         tags: "STICKER · CUSTOM DESIGN · Purikura,",
         description: "เน้นรูปภาพ 4 เหลี่ยมหลาย ๆ ชิ้นในแผ่น ตกแต่งภาพสไตล์ Purikura หรือสติกเกอร์โฟโต้บูธญี่ปุ่น สามารถปรับแต่งโทนสี ธีม และองค์ประกอบต่าง ๆ ให้เข้ากับรูปภาพหรือศิลปินที่ชื่นชอบได้เต็มมที่เลย",
-        image: "images/StickerSheet_sy1"
+        image: "images/StickerSheet_sy1.jpg"
       },
       {
         name: "Dicut 50%",
         tags: "STICKER · CUSTOM DESIGN · Dicut 50%",
         description: "ออกแบบได้หลากหลายรูปแบบและหลายทรงคั้บบบ เช่น ตัวอักษร โลโก้ รูป ข้อความ สามารถปรับธีม สีสัน และองค์ประกอบให้เข้ากับศิลปินหรือคอนเซปต์ที่ต้องการได้",
-        image: "images/StickerSheet_sy2"
+        image: "images/StickerSheet_sy2.jpg"
       },
       {
         name: "???",
@@ -188,7 +188,7 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: "images/StickerDiecut_sy1"
+        image: "images/StickerDiecut_sy1.jpg"
       },
       {
         name: "???",
@@ -238,7 +238,7 @@ document.addEventListener("DOMContentLoaded", () => {
        name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: "images/PaperBag_sy1"
+        image: "images/PaperBag_sy1.jpg"
       },
       {
         name: "???",
@@ -262,13 +262,13 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: "images/EcoBag_sy1"
+        image: "images/EcoBag_sy1.jpg"
       },
       {
         name: "Pastel Fabric",
         tags: "Fabric · PATTERN",
         description: "ได้แรงบันดาลใจจากลวดลายผ้าและงานเย็บปะติดปะต่อ ผสมผสานลายตาราง ลายทาง สีพื้น และลวดลายน่ารัก ๆ เข้าด้วยกันนนน เหมาะสำหรับงานออกแบบถุงผ้า ถุงกระดาษ Giveaway อันอื่นก้ทำได้น้าเผื่อใครชอบน้องประมาณนี้บอกเค้าได้เลยย ♡",
-        image: "images/EcoBag_sy2"
+        image: "images/EcoBag_sy2.jpg"
       },
       {
         name: "???",
@@ -287,19 +287,19 @@ document.addEventListener("DOMContentLoaded", () => {
         name: "Cream soda style",
         tags: "Pink · Blue · yellow",
         description: "ดีไซน์หลักของเค้าเอง จะเน้นโทนสีพาสเทล ชมพู ฟ้า และเหลือง ผสมผสานความน่ารักสดใสค่ะ สามารถนำไปประยุกต์ใช้กับงานได้หลายประเภทด้วยคั้บ เวลาน้อง ๆ ปริ้นออกมาน่ารักมากกก TT",
-        image: "images/Uchiwa_sy1"
+        image: "images/Uchiwa_sy1.jpg"
       },
       {
         name: "Flower Garden",
         tags: "Green · sweet · Rose",
         description: "งานโทนหวาน ๆ ฟุ้ง ๆ ที่ได้รับแรงบันดาลใจมาจากสวนดอกไม้ จะเน้น ดอกไม้ ลายลูกไม้ ซุ้มประตู กรอบวินเทจ มาตกแต่งรอบรูป ให้ฟีลเหมือนอยู่ในสวนดอกไม้เล็ก ๆ ของตัวเอง ใครชอบหวาน ๆ เคะ ๆ อันนี้แหละ ♡",
-        image: "images/Uchiwa_sy2"
+        image: "images/Uchiwa_sy2.jpg"
       },
       {
         name: "CUSTOM THEME",
         tags: "",
-        description: "images/Uchiwa_sy3",
-        image: ""
+        description: "",
+        image: "images/Uchiwa_sy3.jpg"
       }
     ],
 
