@@ -6,6 +6,71 @@
   <meta name="description" content="Cream s♡︎da — Graphic Design" />
   <title>Cream s♡︎da — Graphic Design</title>
   <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* ขยายช่องรูปตัวอย่างงานเร่งให้เต็มความกว้างของการ์ด */
+    .urgent-level {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: stretch !important;
+      gap: 14px !important;
+    }
+
+    .urgent-image-slot {
+      position: relative !important;
+      display: block !important;
+      flex: none !important;
+      width: 100% !important;
+      max-width: none !important;
+      height: 230px !important;
+      min-height: 230px !important;
+      aspect-ratio: auto !important;
+      overflow: hidden !important;
+      border-radius: 16px !important;
+    }
+
+    .urgent-image-slot img {
+      display: block;
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-width: none !important;
+      object-fit: cover !important;
+      border-radius: inherit !important;
+    }
+
+    /* ซ่อนรูปที่ยังเป็น placeholder ??? แต่คงข้อความบอกตำแหน่งรูปไว้ */
+    .urgent-image-slot img[src="???"] {
+      display: none !important;
+    }
+
+    .urgent-image-slot span {
+      position: absolute !important;
+      inset: 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: 100% !important;
+      height: 100% !important;
+      text-align: center !important;
+      border-radius: inherit !important;
+    }
+
+    .urgent-level-copy {
+      width: 100% !important;
+      min-width: 0 !important;
+    }
+
+    @media (max-width: 700px) {
+      .urgent-image-slot {
+        height: 200px !important;
+        min-height: 200px !important;
+      }
+    }
+  </style>
+
 </head>
 <body>
   <!-- ส่วนพื้นหลังดาว Animation -->
