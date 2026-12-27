@@ -71,6 +71,35 @@
     }
   </style>
 
+
+  <style>
+    /* CUSTOMIZATION: จัดการ์ด 4 ใบให้เรียงเต็มแถว */
+    .custom-grid {
+      display: grid !important;
+      grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      width: 100% !important;
+      gap: 16px !important;
+    }
+
+    .custom-grid > .custom-card {
+      min-width: 0 !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    @media (max-width: 900px) {
+      .custom-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .custom-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+
 </head>
 <body>
   <!-- ส่วนพื้นหลังดาว Animation -->
@@ -317,6 +346,7 @@
             <div class="custom-card"><strong>01</strong><span>เปลี่ยนสี เปลี่ยนรูปภาพ เปลี่ยนข้อความ</span><small>DESIGN ADJUSTMENT · ภายในคอนเซ็ปต์เดิม · จะได้รับทุกไฟล์ที่เปลี่ยนนะคะ</small><b class="custom-price">20-50 ฿ / งาน</b></div>
             <div class="custom-card"><strong>02</strong><span>ปรับขนาด</span><small>Resize the design</small><b class="custom-price">20-80 ฿ / งาน</b></div>
             <div class="custom-card"><strong>03</strong><span>วาดเพิ่มคาแรคเตอร์</span><small>คน · สัตว์ · ขนม / รับไฟล์วาดแยก</small><b class="custom-price">20–80 ฿ บาท / คาแรคเตอร์</b><button class="character-view-btn" type="button" id="characterGalleryOpen">ดูตัวอย่างงานวาด ♡</button></div>
+            <div class="custom-card"><strong>04</strong><span>บริการปรับแต่งอื่น ๆ</span><small>OTHER CUSTOMIZATION · งานเพิ่มเติมนอกเหนือจากรายการข้างต้น สามารถสอบถามรายละเอียดก่อนได้ค่ะ</small><b class="custom-price">สอบถามราคา</b></div>
           </div>
           <!-- ขอบเขตงาน -->
           <div class="custom-notes">
