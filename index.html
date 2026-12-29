@@ -101,9 +101,33 @@
   </style>
 
 </head>
-<body>
+<body class="has-intro">
+  <!-- Intro / Loading Screen -->
+  <div class="site-intro" id="siteIntro" aria-label="Cream s♡︎da">
+    <div class="site-intro-inner">
+      <div class="intro-logo-stack">
+        <img class="intro-logo intro-logo-a" src="images/logo 2.png" alt="">
+        <img class="intro-logo intro-logo-b" src="images/logo 3.png" alt="">
+        <img class="intro-logo-1" src="images/logo 1.png" alt="">
+      </div>
+      <img class="intro-star intro-star-1" src="images/star 1.png" alt="">
+      <img class="intro-star intro-star-2" src="images/star 2.png" alt="">
+      <img class="intro-star intro-star-3" src="images/star 3.png" alt="">
+      <img class="intro-star intro-star-4" src="images/star 4.png" alt="">
+      <span class="intro-spark intro-spark-a"></span>
+      <span class="intro-spark intro-spark-b"></span>
+      <p class="site-intro-label">CREAM S♡︎DA</p>
+    </div>
+  </div>
+
   <!-- ส่วนพื้นหลังดาว Animation -->
   <div class="star-field" id="starField" aria-hidden="true"></div>
+  <div class="site-decoration-stars" aria-hidden="true">
+    <img src="images/star 1.png" class="site-star site-star-1" alt="">
+    <img src="images/star 2.png" class="site-star site-star-2" alt="">
+    <img src="images/star 3.png" class="site-star site-star-3" alt="">
+    <img src="images/star 4.png" class="site-star site-star-4" alt="">
+  </div>
 
 
   
@@ -112,7 +136,7 @@
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="brand" href="#home" aria-label="Cream s♡︎da Home">
-      <span class="brand-fallback">Cream <span>s♡︎da</span></span>
+      <img class="brand-logo" src="images/logo 1.png" alt="Cream s♡︎da">
     </a>
 
       <!-- ส่วนเมนูนำทาง -->
@@ -138,6 +162,13 @@
       </div>
     </div>
   </header>
+
+  <!-- Floating contact -->
+  <a class="floating-contact" href="https://x.com/immycreamsoda" target="_blank" rel="noopener noreferrer" aria-label="ติดต่อ Cream s♡︎da">
+    <svg class="floating-contact-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke="#fdc3e1" stroke-linejoin="round" d="M12 20.5c5.799 0 10.5 -4.03 10.5 -9s-4.701 -9 -10.5 -9 -10.5 4.03 -10.5 9c0 3.13 1.865 5.888 4.694 7.5 0 1.412 -1.694 3 -1.694 3 1.211 0.136 3.87 -0.034 4.817 -1.797 0.856 0.194 1.756 0.297 2.683 0.297Z" stroke-width="1"></path>
+    </svg>
+  </a>
 
   <main>
     <!-- ส่วน Hero -->
@@ -170,19 +201,62 @@
           </div>
         </div>
 
-        <div class="hero-card">
-          <div class="hero-card-inner">
-            <div class="mini-label">CREAM S♡︎DA</div>
-            <div class="hero-orbit orbit-one"></div>
-            <div class="hero-orbit orbit-two"></div>
-            <div class="hero-spark spark-a"></div>
-            <div class="hero-spark spark-b"></div>
-            <div class="hero-card-title">sweet<br /><strong>design</strong></div>
-            <div class="hero-card-caption">made with soft Heart<br />and a little sparkle.</div>
-            <div class="hero-card-stamp">2027<br /><span>design menu</span></div>
-          </div>
+       
+<div class="hero-card">
+  <div class="hero-card-inner hero-mascot-card">
+
+    <div class="design-app-topbar">
+      <span class="app-logo">♡</span>
+      <span class="app-name">CREAM S♡︎DA STUDIO</span>
+      <span class="app-file">mascot_design.psd</span>
+      <div class="app-window-btns"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="design-toolbar" aria-hidden="true">
+      <span class="tool-active"><img src="move-tool.svg" alt=""></span>
+      <span><img src="color-palette.svg" alt=""></span>
+      <span><img src="paintbrush.svg" alt=""></span>
+      <span><img src="text-style.svg" alt=""></span>
+      <span><img src="pen-tool.svg" alt=""></span>
+      <span><img src="zoom-tool.svg" alt=""></span>
+    </div>
+
+    <div class="design-workspace">
+      <div class="workspace-ruler ruler-top"></div>
+      <div class="mascot-artboard">
+        <span class="artboard-label">ARTBOARD 01</span>
+        <div class="mascot-cloud"></div>
+        <div class="mascot-decor decor-star1"><img src="images/star 1.png" alt=""></div>
+        <div class="mascot-decor decor-star2"><img src="images/star 2.png" alt=""></div>
+        <div class="mascot-decor decor-star3"><img src="images/star 3.png" alt=""></div>
+        <div class="mascot-decor decor-star4"><img src="images/star 4.png" alt=""></div>
+        <div class="mascot-character"><img src="images/logo 3.png"></div>
+        <div class="mascot-tag tag-left">♡ แบ่งปัน</div>
+        <div class="mascot-tag tag-right">✦ ความน่ารัก</div>
+        <div class="mascot-bottom">
+          <span class="mascot-caption">ちいさな おもいを かたちに</span>
+          <strong>made with ♡</strong>
+          <small>CREAM S♡︎DA DESIGN · 2027</small>
         </div>
       </div>
+    </div>
+
+    <aside class="design-layers">
+      <span class="panel-title">PROPERTIES</span>
+      <small>Transform</small><div class="property-line">W&nbsp; 680 px</div><div class="property-line">H&nbsp; 820 px</div>
+      <span class="panel-title layers-title">LAYERS ♡</span>
+      <div class="layer-row selected">◉ Cute</div>
+      <div class="layer-row">◉ Decoration</div>
+      <div class="layer-row">◉ Background</div>
+      <span class="panel-title">COLORS</span>
+      <div class="color-palette"><i></i><i></i><i></i><i></i></div>
+    </aside>
+
+    <div class="design-status"><span>1920 × 1080 px</span><span>RGB / 8</span><span>100%</span><span class="status-ready">● READY</span></div>
+
+  </div>
+</div>
+
     </section>
 
     <!-- ส่วนแนะนำร้านแบบสั้น -->
@@ -366,7 +440,6 @@
           <!-- งานเร่ง -->
           <div class="urgent-note">
             <div class="urgent-title">
-              <span class="urgent-heart">♥</span>
               <strong>งานเร่ง</strong>
             </div>
             <div class="urgent-price">+ 20 – 80 บาท / งาน</div>
@@ -541,9 +614,8 @@
           </div>
 
           <div class="contact-list">
-            <a href="#" class="contact-item"><span>INSTAGRAM</span><strong>@yourusername</strong></a>
-            <a href="https://x.com/immycreamsoda" class="contact-item" target="_blank" rel="noopener noreferrer"><span>TWITTER / X ↗</span><strong>@immycreamsoda</strong></a>
-            <a href="#" class="contact-item"><span>EMAIL</span><strong>your@email.com</strong></a>
+            <a href="https://x.com/immycreamsoda" class="contact-item" target="_blank" rel="noopener noreferrer"><span>TWITTER / X </span><strong>@immycreamsoda</strong></a>
+            <a href="#" class="contact-item"><span>EMAIL</span><strong>csodacms@gmail.com</strong></a>
           </div>
 
           <button class="btn btn-primary" data-booking-open>จองคิว commission</button>
@@ -569,7 +641,7 @@
       <div class="howto-header">
         <p class="eyebrow">HOW TO BRIEF</p>
         <h2 id="howToBriefTitle">วิธีส่งบรีฟเบื้องต้น</h2>
-        <p>ตัวอย่างการบรีฟงานสามารถส่งผ่าน DM ได้เลยน้า **เป็นแค่ตัวอย่างเบื้องต้นเท่านั้นนะค้าบ สามารส่งได้ทุกแบบเลย pdf ,วาดร่างเอง ขอแค่รายละเอียดครบพอค้าบ** </p>
+        <p>ตัวอย่างการบรีฟงานสามารถส่งผ่าน DM ได้เลยน้า <b>เป็นแค่ตัวอย่างเบื้องต้นเท่านั้นนะค้าบ สามารส่งได้ทุกแบบเลย pdf ,วาดร่างเอง ขอแค่รายละเอียดครบพอค้าบ</b></p>
       </div>
 
       <div class="howto-chat">
@@ -619,7 +691,7 @@
               <span>
                 ประเภทงาน : Photocard หน้า-หลัง<br>
                 จำนวน : 1 แบบ<br>
-                ขนาด : 55 × 85 mm<br>
+                ขนาด/ค่าสี : 55 × 85 mm / CMYK or RGB<br>
                 โทนสี : ชมพู / ฟ้า / เหลือง<br>
                 ข้อความ : ด้านหน้า “anton 0321 2004” / ด้านหลัง “anton”<br>
                 รายละเอียด : อยากได้งานน่ารัก ๆ และมีคาแรคเตอร์น้องหมาโกลเด้นหน้าดื้อๆ นิดนึง อยู่ในงานด้วยยย<br>
@@ -637,23 +709,47 @@
             <span class="chat-name">pudding_pink♡</span>
             <div class="chat-bubble customer">
               <b></b>
-              <span>รูปภาพและตัวอย่างสไตล์ที่ชอบอยู่ในลิงก์ Google Drive ค่ะ ส่วน Template เป็นไฟล์จากโรงพิมพ์คนะคะ</span>
+              <span>รูปภาพและตัวอย่างสไตล์ที่ชอบอยู่ในลิงก์ Google Drive ค่ะ ส่วน Template เป็นไฟล์จากโรงพิมพ์นะคะ</span>
             </div>
             <div class="chat-attachment chat-link">
-              <span class="attachment-icon">↗</span>
-              <div>
-                <b>Google Drive</b>
-                <small>Reference · รูปภาพประกอบ</small>
-              </div>
-            </div>
-            <div class="chat-attachment chat-file">
-              <span class="attachment-icon">♡</span>
-              <div>
-                <b>Photocard_Template.psd</b>
-                <small>Print Template · 55 × 85 mm</small>
-              </div>
-            </div>
-            <small class="chat-time">14:35 · Seen</small>
+  <span class="attachment-icon">
+    <!-- Google Drive: Layout Window -->
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 48 48"
+         width="24" height="24"
+         fill="none"
+         aria-hidden="true">
+      <path fill="#79afd0" fill-rule="evenodd"
+        d="M5.571 15.429v25.714c0 .71.576 1.286 1.286 1.286H15V15.429H5.571Zm13.714 15.642v11.358h21.857c.71 0 1.286-.576 1.286-1.286V31.071H19.286Zm23.143-4.285H19.286V15.429h23.142v11.357Zm4.286 2.142V6.857c0-3.077-2.495-5.571-5.572-5.571H6.857c-3.077 0-5.571 2.494-5.571 5.571v34.286c0 3.077 2.494 5.571 5.571 5.571h34.286c3.077 0 5.571-2.494 5.571-5.571V28.928Z"/>
+    </svg>
+  </span>
+
+  <div>
+    <b>Photocard_Template.psd</b>
+    <small>Print Template · 55 × 85 mm</small>
+  </div>
+</div>
+
+<div class="chat-attachment chat-file">
+  <span class="attachment-icon">
+    <!-- Photocard Template: New Folder -->
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 48 48"
+         width="24" height="24"
+         fill="none"
+         aria-hidden="true">
+      <path fill="#d99bba" fill-rule="evenodd"
+        d="M4 10c0-2.2 1.8-4 4-4h12l4 5h16c2.2 0 4 1.8 4 4v22c0 2.2-1.8 4-4 4H8c-2.2 0-4-1.8-4-4V10Z"/>
+    </svg>
+  </span>
+
+  <div>
+    <b>Google Drive</b>
+    <small>Reference · รูปภาพประกอบ</small>
+  </div>
+</div>
+
+<small class="chat-time">14:35 · Seen</small>
           </div>
         </div>
 
@@ -685,7 +781,7 @@
           <p>คัดลอกแบบฟอร์มนี้แล้วเติมข้อมูลส่งทาง DM ได้เลยน้า สามารถแนบรูปในแชท / ส่งเป็นลิงก์ Google Drive ก็ได้ หากมีไฟล์ Template จากโรงพิมพ์แนบมาได้เลย ห้ามลืมเปิดสิทธิ์ให้เข้าถึงไฟล์ให้เค้าน้าา</p>
           <div class="template-text" id="briefTemplateText">ประเภทงาน :
 จำนวน :
-ขนาด :
+ขนาด/ค่าสี :
 โทนสี :
 ข้อความ :
 รายละเอียด :
@@ -864,6 +960,18 @@
       doneBtn?.addEventListener("click",closeHowToBrief);
       modal.addEventListener("click",(event)=>{ if(event.target===modal) closeHowToBrief(); });
       document.addEventListener("keydown",(event)=>{ if(event.key==="Escape") { if(modal.classList.contains("is-open")) closeHowToBrief(); closeGallery(); } });
+    })();
+  </script>
+  <script>
+    (() => {
+      const intro = document.getElementById("siteIntro");
+      if (!intro) return;
+      const finishIntro = () => {
+        intro.classList.add("is-leaving");
+        document.body.classList.remove("has-intro");
+        window.setTimeout(() => intro.remove(), 900);
+      };
+      window.setTimeout(finishIntro, 2400);
     })();
   </script>
   <script src="main.js"></script>
