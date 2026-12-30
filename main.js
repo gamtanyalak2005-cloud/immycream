@@ -947,7 +947,7 @@ function renderStyle() {
     if (queueStatus) { queueStatus.textContent = "CHECKING QUEUE..."; queueStatus.classList.remove("is-closed"); }
     if (queueError) { queueError.classList.remove("show"); queueError.textContent = ""; }
     try {
-      const response = await fetch("https://creamsoda-admin.littledesign.workers.dev/api/queue", { method: "GET", cache: "no-store" });
+      const response = await fetch("https://creamsoda-admin.csoda.workers.dev/api/queue", { method: "GET", cache: "no-store" });
       if (!response.ok) throw new Error("Queue API unavailable");
       const data = await response.json();
       if (data.error) throw new Error(data.error);
